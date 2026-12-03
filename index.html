@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Smart Investor — automated investment research for India and US markets.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Smart Investor</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brandmark">SI</div><div><strong>Smart Investor</strong><small>Research before investing</small></div></div>
+    <span class="status"><i></i> Research engine setup</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">INDIA + UNITED STATES</p>
+      <h1>Find opportunities.<br><span>Understand the risks.</span></h1>
+      <p class="intro">Your personal investment research platform. You can explore opportunities automatically or search for a company yourself.</p>
+      <div class="searchrow">
+        <input id="searchInput" type="search" placeholder="Optional: search a company or ticker (e.g. RELIANCE, AAPL)" aria-label="Search company">
+        <button id="searchBtn">Search</button>
+      </div>
+      <p id="searchMessage" class="muted small">Searching is optional. You do not need to enter a stock to use the app.</p>
+    </section>
+
+    <section class="sectionhead">
+      <div><p class="eyebrow">DISCOVERY</p><h2>Opportunity scanner</h2></div>
+      <span class="pill">Automatic research planned</span>
+    </section>
+    <section class="notice">
+      <div class="noticeicon">↗</div>
+      <div><strong>Market scanner is being connected</strong><p>Live recommendations will appear only after the data sources and research checks are working. This preview does not invent stock picks or display sample scores as real recommendations.</p></div>
+    </section>
+
+    <section class="grid">
+      <article class="tile"><span class="tileicon">🇮🇳</span><h3>India market</h3><p>NSE / BSE stocks, mutual funds, ETFs, REITs and InvITs.</p><span class="tag">Data integration pending</span></article>
+      <article class="tile"><span class="tileicon">🇺🇸</span><h3>US market</h3><p>NYSE / NASDAQ stocks and ETFs, with SEC filing research.</p><span class="tag">Data integration pending</span></article>
+      <article class="tile"><span class="tileicon">⌁</span><h3>Risk categories</h3><p>Low, Moderate and High risk, with evidence and data freshness.</p><span class="tag">Scoring engine pending</span></article>
+      <article class="tile"><span class="tileicon">⌕</span><h3>Deep research</h3><p>Financial health, valuation, future demand, governance and supply chain.</p><span class="tag">Research engine pending</span></article>
+    </section>
+
+    <section class="sectionhead"><div><p class="eyebrow">YOUR SPACE</p><h2>Portfolio & watchlist</h2></div></section>
+    <section class="notice secondary"><div class="noticeicon">▣</div><div><strong>Private portfolio tracking comes later</strong><p>Holdings and purchase prices will stay in your browser unless you choose to export a backup. Never enter broker passwords, OTPs or API secrets.</p></div></section>
+    <footer><p>Smart Investor Next · Early development build</p><p>Research support only. Not a guarantee of returns or personalised regulated investment advice.</p></footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
