@@ -1,0 +1,38 @@
+
+name: AMFI Daily NAV Collector
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Collect AMFI NAV
+        run: python scripts/collect_amfi_nav.py
+
+      - name: Save updated NAV data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/amfi_nav.json data/collection_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily AMFI NAV data"
+            git push
+          else
+            echo "No changes in NAV data"
+          fi
