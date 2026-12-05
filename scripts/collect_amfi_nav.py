@@ -8,11 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 
-URL = "https://www.amfiindia.com/spages/NAVAll.txt"
+URL = "https://portal.amfiindia.com/spages/NAVAll.txt"
 
 request = urllib.request.Request(
     URL,
-    headers={"User-Agent": "SmartInvestorResearch/0.1"}
+    headers={"User-Agent": "SmartInvestorResearch/0.2"}
 )
 
 with urllib.request.urlopen(request, timeout=60) as response:
@@ -32,8 +32,16 @@ for line in raw.splitlines():
         continue
 
     try:
-        nav = float(parts[4].strip())
-    except ValueError:
+        if len(parts) >= 8:
+            nav = float(parts[6].strip())
+            nav_date = parts[7].strip()
+        else:
+            nav = float(parts[4].strip())
+            nav_date = parts[5].strip()
+    except (ValueError, IndexError):
+        continue
+
+    if nav <= 0 or not nav_date:
         continue
 
     records.append({
@@ -42,11 +50,14 @@ for line in raw.splitlines():
         "isin_reinvestment": parts[2].strip(),
         "scheme_name": parts[3].strip(),
         "nav": nav,
-        "nav_date": parts[5].strip()
+        "nav_date": nav_date
     })
 
 if not records:
-    raise SystemExit("No valid AMFI NAV records received. Check source response.")
+    raise SystemExit(
+        "No valid AMFI NAV records received. "
+        "Check source response and file format."
+    )
 
 collected_at = datetime.now(timezone.utc).isoformat()
 
