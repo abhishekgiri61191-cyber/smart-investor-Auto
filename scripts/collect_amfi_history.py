@@ -21,24 +21,30 @@ BASE_URL = (
     "DownloadNAVHistoryReport_Po.aspx"
 )
 
-FIELDNAMES = [
-    "scheme_code", "scheme_name",
-    "isin_growth", "isin_reinvestment",
-    "nav", "nav_date", "fund_type"
+FIELDS = [
+    "scheme_code", "scheme_name", "isin_growth",
+    "isin_reinvestment", "nav", "nav_date", "fund_type"
 ]
 
-def fmt_date(value):
-    return value.strftime("%d-%b-%Y")
+def fmt_date(d):
+    return d.strftime("%d-%b-%Y")
 
-# Load and preserve previous records
+def parse_date(value):
+    for fmt in ("%d-%b-%Y", "%d-%b-%y"):
+        try:
+            return datetime.strptime(value.strip(), fmt).date().isoformat()
+        except ValueError:
+            pass
+    raise ValueError("Unknown NAV date: " + value)
+
 records = {}
 
+# Preserve previous history
 if OUTPUT.exists():
     with gzip.open(OUTPUT, "rt", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             records[(row["scheme_code"], row["nav_date"])] = row
 
-# Download in 7-day chunks
 for fund_type in (1, 2, 3):
     chunk_start = FROM_DATE
 
@@ -53,7 +59,7 @@ for fund_type in (1, 2, 3):
 
         request = urllib.request.Request(
             url,
-            headers={"User-Agent": "SmartInvestorResearch/0.5"}
+            headers={"User-Agent": "SmartInvestorResearch/0.6"}
         )
 
         success = False
@@ -64,48 +70,49 @@ for fund_type in (1, 2, 3):
                     request, timeout=180
                 ) as response:
                     raw = response.read().decode(
-                        "utf-8", errors="replace"
+                        "utf-8-sig", errors="replace"
                     )
 
                 chunk_records = []
 
                 for line in raw.splitlines():
-                    parts = line.strip().split(";")
+                    parts = [p.strip() for p in line.split(";")]
 
                     if len(parts) < 8:
                         continue
 
-                    code = parts[0].strip()
+                    code = parts[0]
 
                     if not code.isdigit():
                         continue
 
                     try:
-                        nav = float(parts[4].strip())
-                        nav_date = datetime.strptime(
-                            parts[7].strip(), "%d-%b-%Y"
-                        ).date().isoformat()
+                        nav = float(parts[6].replace(",", ""))
+                        nav_date = parse_date(parts[7])
                     except (ValueError, IndexError):
                         continue
 
                     if nav <= 0:
                         continue
 
-                    chunk_records.append({
+                    row = {
                         "scheme_code": code,
-                        "scheme_name": parts[1].strip(),
-                        "isin_growth": parts[2].strip(),
-                        "isin_reinvestment": parts[3].strip(),
+                        "scheme_name": " ".join(
+                            p for p in parts[1:4] if p
+                        ),
+                        "isin_growth": parts[4],
+                        "isin_reinvestment": parts[5],
                         "nav": str(nav),
                         "nav_date": nav_date,
                         "fund_type": str(fund_type)
-                    })
+                    }
+
+                    chunk_records.append(row)
 
                 if not chunk_records:
                     raise ValueError(
-                        f"No records in response. "
-                        f"Response size: {len(raw)} bytes. "
-                        f"Preview: {raw[:200]!r}"
+                        f"No valid rows. Response size: {len(raw)}. "
+                        f"Preview: {raw[:300]!r}"
                     )
 
                 for row in chunk_records:
@@ -113,39 +120,33 @@ for fund_type in (1, 2, 3):
                     records[key] = row
 
                 print(
-                    f"Type {fund_type}: "
-                    f"{chunk_start} to {chunk_end} - "
-                    f"{len(chunk_records)} records"
+                    f"Type {fund_type}: {chunk_start} to "
+                    f"{chunk_end}: {len(chunk_records)} records"
                 )
 
                 success = True
                 break
 
             except Exception as error:
-                print(
-                    f"Attempt {attempt + 1}, type {fund_type}, "
-                    f"{chunk_start}: {error}"
-                )
+                print(f"Attempt {attempt + 1}: {error}")
                 time.sleep(10 * (attempt + 1))
 
         if not success:
             raise SystemExit(
-                f"Failed: type {fund_type}, "
+                f"Failed for type {fund_type}, "
                 f"{chunk_start} to {chunk_end}"
             )
 
         chunk_start = chunk_end + timedelta(days=1)
 
-# Save merged, deduplicated history
+# Save merged history
 sorted_records = sorted(
     records.values(),
-    key=lambda row: (row["scheme_code"], row["nav_date"])
+    key=lambda r: (r["scheme_code"], r["nav_date"])
 )
 
-with gzip.open(
-    OUTPUT, "wt", encoding="utf-8", newline=""
-) as f:
-    writer = csv.DictWriter(f, fieldnames=FIELDNAMES)
+with gzip.open(OUTPUT, "wt", encoding="utf-8", newline="") as f:
+    writer = csv.DictWriter(f, fieldnames=FIELDS)
     writer.writeheader()
     writer.writerows(sorted_records)
 
@@ -158,7 +159,4 @@ STATUS.write_text(
     encoding="utf-8"
 )
 
-print(
-    f"Historical NAV collection successful: "
-    f"{len(sorted_records)} records"
-)
+print(f"Historical NAV successful: {len(sorted_records)} records")
