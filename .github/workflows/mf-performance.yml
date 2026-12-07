@@ -1,0 +1,43 @@
+
+name: Mutual Fund Performance Calculator
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - AMFI Daily NAV Collector
+      - AMFI Historical NAV Collector
+    types:
+      - completed
+
+permissions:
+  contents: write
+
+jobs:
+  calculate:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Calculate MF Performance
+        run: python scripts/calculate_mf_performance.py
+
+      - name: Save performance data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mf_performance.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update mutual fund performance data"
+            git push
+          else
+            echo "No performance changes"
+          fi
