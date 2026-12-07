@@ -40,3 +40,69 @@ async function loadAmfiNav() {
 }
 
 document.addEventListener("DOMContentLoaded", loadAmfiNav);
+
+async function loadMfPerformance() {
+  const status = document.getElementById("mf-performance-status");
+  const container = document.getElementById("mf-performance-data");
+
+  if (!status || !container) return;
+
+  try {
+    status.textContent = "Loading Mutual Fund performance...";
+
+    const response = await fetch("./data/mf_performance.json");
+
+    if (!response.ok) {
+      throw new Error("Performance data unavailable");
+    }
+
+    const result = await response.json();
+    const records = result.records || [];
+
+    const available = records
+      .filter(item => item.return_1m_pct !== null ||
+                      item.return_3m_pct !== null)
+      .sort((a, b) =>
+        (b.return_3m_pct ?? -Infinity) -
+        (a.return_3m_pct ?? -Infinity)
+      );
+
+    const formatReturn = value =>
+      value === null || value === undefined
+        ? "Insufficient Data"
+        : `${value > 0 ? "+" : ""}${value}%`;
+
+    const escapeHTML = value =>
+      String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      })[char]);
+
+    container.innerHTML = `
+      <p><strong>Total schemes:</strong> ${records.length}</p>
+      <p><strong>Last calculated:</strong>
+        ${escapeHTML(result.calculated_at_utc)}</p>
+      <h3>Top Mutual Funds by 3M Return</h3>
+      ${available.slice(0, 10).map(item => `
+        <div class="amfi-record">
+          <strong>${escapeHTML(item.scheme_name)}</strong><br>
+          Latest NAV: ${item.latest_nav}<br>
+          NAV Date: ${escapeHTML(item.nav_date)}<br>
+          1M Return: ${formatReturn(item.return_1m_pct)}<br>
+          3M Return: ${formatReturn(item.return_3m_pct)}
+        </div>
+      `).join("")}
+    `;
+
+    status.textContent = "Mutual Fund performance loaded successfully.";
+
+  } catch (error) {
+    status.textContent = "Performance data could not be loaded.";
+    console.error(error);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", loadMfPerformance);
