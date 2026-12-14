@@ -1,7 +1,7 @@
 {
   "source": "AMFI",
   "source_url": "https://portal.amfiindia.com/spages/NAVAll.txt",
-  "collected_at_utc": "2026-12-13T04:47:08.792104+00:00",
+  "collected_at_utc": "2026-12-14T04:48:43.349351+00:00",
   "record_count": 14296,
   "records": [
     {
@@ -23545,32 +23545,32 @@
       "isin_growth": "INF846K01J46",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 40.8,
-      "nav_date": "10-Dec-2026"
+      "nav": 41.01,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "145109",
       "isin_growth": "INF846K01J53",
       "isin_reinvestment": "INF846K01J61",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 27.37,
-      "nav_date": "10-Dec-2026"
+      "nav": 27.52,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "145112",
       "isin_growth": "INF846K01J79",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 36.48,
-      "nav_date": "10-Dec-2026"
+      "nav": 36.67,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "145111",
       "isin_growth": "INF846K01J87",
       "isin_reinvestment": "INF846K01J95",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 21.28,
-      "nav_date": "10-Dec-2026"
+      "nav": 21.39,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "152408",
@@ -64097,32 +64097,32 @@
       "isin_growth": "INF251K01QT5",
       "isin_reinvestment": "-",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.8911,
-      "nav_date": "10-Dec-2026"
+      "nav": 15.9671,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "150287",
       "isin_growth": "INF251K01QU3",
       "isin_reinvestment": "INF251K01QV1",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.8911,
-      "nav_date": "10-Dec-2026"
+      "nav": 15.9671,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "150286",
       "isin_growth": "INF251K01QR9",
       "isin_reinvestment": "INF251K01QS7",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 14.9807,
-      "nav_date": "10-Dec-2026"
+      "nav": 15.052,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "150284",
       "isin_growth": "INF251K01QQ1",
       "isin_reinvestment": "-",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 14.9807,
-      "nav_date": "10-Dec-2026"
+      "nav": 15.052,
+      "nav_date": "11-Dec-2026"
     },
     {
       "scheme_code": "119276",
