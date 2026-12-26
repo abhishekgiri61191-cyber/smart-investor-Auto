@@ -1,7 +1,7 @@
 {
   "source": "AMFI",
   "source_url": "https://portal.amfiindia.com/spages/NAVAll.txt",
-  "collected_at_utc": "2026-12-25T03:47:26.076227+00:00",
+  "collected_at_utc": "2026-12-26T03:40:20.842954+00:00",
   "record_count": 14314,
   "records": [
     {
@@ -2682,47 +2682,47 @@
       "isin_reinvestment": "INF194K01VY7",
       "scheme_name": "BANDHAN LIQUID Fund",
       "nav": 1001.4161,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "108690",
       "isin_growth": "INF194K01VX9",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 3449.0028,
-      "nav_date": "24-Dec-2026"
+      "nav": 3451.0816,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "108693",
       "isin_growth": "INF194K01WF4",
       "isin_reinvestment": "INF194K01WE7",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1004.5652,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.1706,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115489",
       "isin_growth": "INF194K01WC1",
       "isin_reinvestment": "INF194K01WB3",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1489.072,
-      "nav_date": "24-Dec-2026"
+      "nav": 1489.9695,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "108691",
       "isin_growth": "INF194K01WI8",
       "isin_reinvestment": "INF194K01WH0",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1002.2406,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.9792,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139582",
       "isin_growth": "INF194KA14C0",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1.8589,
-      "nav_date": "24-Dec-2026"
+      "nav": 1.8601,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139583",
@@ -2730,15 +2730,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
       "nav": 1.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139584",
       "isin_growth": "INF194KA12C4",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1.8589,
-      "nav_date": "24-Dec-2026"
+      "nav": 1.8601,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139585",
@@ -2746,23 +2746,23 @@
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
       "nav": 1.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118365",
       "isin_growth": "INF194K01J36",
       "isin_reinvestment": "INF194K01J28",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1012.1359,
-      "nav_date": "24-Dec-2026"
+      "nav": 1012.7593,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118367",
       "isin_growth": "INF194KB1JT8",
       "isin_reinvestment": "INF194K01J51",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1008.0069,
-      "nav_date": "24-Dec-2026"
+      "nav": 1007.7329,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118366",
@@ -2770,23 +2770,23 @@
       "isin_reinvestment": "INF194K01I78",
       "scheme_name": "BANDHAN LIQUID Fund",
       "nav": 1001.6663,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118364",
       "isin_growth": "INF194K01I60",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 3490.2952,
-      "nav_date": "24-Dec-2026"
+      "nav": 3492.4447,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118363",
       "isin_growth": "INF194K01J02",
       "isin_reinvestment": "INF194K01I94",
       "scheme_name": "BANDHAN LIQUID Fund",
-      "nav": 1406.1222,
-      "nav_date": "24-Dec-2026"
+      "nav": 1406.9881,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "141887",
@@ -2889,32 +2889,32 @@
       "isin_growth": "INF754K01GY9",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2174.9755,
-      "nav_date": "24-Dec-2026"
+      "nav": 2176.3205,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140196",
       "isin_growth": "INF754K01GM4",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3738.482,
-      "nav_date": "24-Dec-2026"
+      "nav": 3740.7937,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140198",
       "isin_growth": "INF754K01GO0",
       "isin_reinvestment": "INF754K01GN2",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3584.5105,
-      "nav_date": "24-Dec-2026"
+      "nav": 3586.727,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140192",
       "isin_growth": "INF754K01GX1",
       "isin_reinvestment": "INF754K01GT9",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3584.469,
-      "nav_date": "24-Dec-2026"
+      "nav": 3586.6854,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140193",
@@ -2922,127 +2922,127 @@
       "isin_reinvestment": "INF754K01GP7",
       "scheme_name": "Edelweiss Liquid Fund",
       "nav": 1194.0574,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140199",
       "isin_growth": "INF754K01GV5",
       "isin_reinvestment": "INF754K01GR3",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2477.5032,
-      "nav_date": "24-Dec-2026"
+      "nav": 2479.0351,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140197",
       "isin_growth": "INF754K01GW3",
       "isin_reinvestment": "INF754K01GS1",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1009.6266,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.6821,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140195",
       "isin_growth": "INF754K01GU7",
       "isin_reinvestment": "INF754K01GQ5",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2173.6549,
-      "nav_date": "24-Dec-2026"
+      "nav": 2174.9989,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140189",
       "isin_growth": "INF754K01HR1",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2131.4577,
-      "nav_date": "24-Dec-2026"
+      "nav": 2132.7611,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140182",
       "isin_growth": "INF754K01GZ6",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3658.9361,
-      "nav_date": "24-Dec-2026"
+      "nav": 3661.1759,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140190",
       "isin_growth": "INF754K01GK8",
       "isin_reinvestment": "INF754K01GL6",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3505.0042,
-      "nav_date": "24-Dec-2026"
+      "nav": 3507.1498,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140188",
       "isin_growth": "INF754K01HQ3",
       "isin_reinvestment": "INF754K01HP5",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2377.7306,
-      "nav_date": "24-Dec-2026"
+      "nav": 2379.1861,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140181",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01HA7",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1354.7989,
-      "nav_date": "24-Dec-2026"
+      "nav": 1355.6282,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140184",
       "isin_growth": "INF754K01HK6",
       "isin_reinvestment": "INF754K01HC3",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 2156.5714,
-      "nav_date": "24-Dec-2026"
+      "nav": 2157.8915,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140183",
       "isin_growth": "INF754K01HL4",
       "isin_reinvestment": "INF754K01HD1",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1088.1296,
-      "nav_date": "24-Dec-2026"
+      "nav": 1082.8611,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140185",
       "isin_growth": "INF754K01HJ8",
       "isin_reinvestment": "INF754K01HB5",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1215.5367,
-      "nav_date": "24-Dec-2026"
+      "nav": 1216.2807,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140176",
       "isin_growth": "INF754K01HE9",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 3327.5315,
-      "nav_date": "24-Dec-2026"
+      "nav": 3329.569,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140178",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01HG4",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1231.3004,
-      "nav_date": "24-Dec-2026"
+      "nav": 1232.0543,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140177",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01HF6",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1192.6335,
-      "nav_date": "24-Dec-2026"
+      "nav": 1193.368,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140180",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01HI0",
       "scheme_name": "Edelweiss Liquid Fund",
-      "nav": 1250.1338,
-      "nav_date": "24-Dec-2026"
+      "nav": 1244.0819,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100541",
@@ -3057,8 +3057,8 @@
       "isin_growth": "INF090I01BB1",
       "isin_reinvestment": "-",
       "scheme_name": "Franklin India Liquid Fund",
-      "nav": 6417.9247,
-      "nav_date": "24-Dec-2026"
+      "nav": 6419.0908,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "100537",
@@ -3073,8 +3073,8 @@
       "isin_growth": "INF090I01JV2",
       "isin_reinvestment": "-",
       "scheme_name": "Franklin India Liquid Fund",
-      "nav": 4348.911,
-      "nav_date": "24-Dec-2026"
+      "nav": 4349.7874,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "100547",
@@ -3105,8 +3105,8 @@
       "isin_growth": "INF090I01BG0",
       "isin_reinvestment": "-",
       "scheme_name": "Franklin India Liquid Fund",
-      "nav": 4309.2941,
-      "nav_date": "24-Dec-2026"
+      "nav": 4310.1558,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "100548",
@@ -3169,16 +3169,16 @@
       "isin_growth": "INF179KB1HP9",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 5675.726,
-      "nav_date": "24-Dec-2026"
+      "nav": 5679.1206,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100868",
       "isin_growth": "INF179KB1HK0",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 5607.3052,
-      "nav_date": "24-Dec-2026"
+      "nav": 5610.6154,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100875",
@@ -3186,7 +3186,7 @@
       "isin_reinvestment": "INF179KB1IC5",
       "scheme_name": "HDFC Liquid Fund",
       "nav": 1019.82,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119089",
@@ -3194,39 +3194,39 @@
       "isin_reinvestment": "INF179KB1HV7",
       "scheme_name": "HDFC Liquid Fund",
       "nav": 1019.82,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100876",
       "isin_growth": "INF179KB1HM6",
       "isin_reinvestment": "INF179KB1HL8",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 1030.8242,
-      "nav_date": "24-Dec-2026"
+      "nav": 1031.4327,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119090",
       "isin_growth": "INF179KB1HO2",
       "isin_reinvestment": "INF179KB1HQ7",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 1030.8885,
-      "nav_date": "24-Dec-2026"
+      "nav": 1031.5051,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100874",
       "isin_growth": "INF179KB1ID3",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 1031.3711,
-      "nav_date": "24-Dec-2026"
+      "nav": 1031.9799,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119088",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Liquid Fund",
-      "nav": 1031.3791,
-      "nav_date": "24-Dec-2026"
+      "nav": 1031.996,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100878",
@@ -3282,7 +3282,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Liquid Fund -",
       "nav": 100.1482,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120198",
@@ -3305,8 +3305,8 @@
       "isin_growth": "INF109K01Q31",
       "isin_reinvestment": "INF109K01Q23",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 198.3777,
-      "nav_date": "24-Dec-2026"
+      "nav": 198.4993,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120188",
@@ -3314,15 +3314,15 @@
       "isin_reinvestment": "INF109K01Q15",
       "scheme_name": "ICICI Prudential Liquid Fund -",
       "nav": 100.1082,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120197",
       "isin_growth": "INF109K01Q49",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 427.7241,
-      "nav_date": "24-Dec-2026"
+      "nav": 427.9864,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120189",
@@ -3345,8 +3345,8 @@
       "isin_growth": "INF109K01Q98",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 100.2146,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.2761,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "130934",
@@ -3361,8 +3361,8 @@
       "isin_growth": "INF109K01VQ1",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 422.9722,
-      "nav_date": "24-Dec-2026"
+      "nav": 423.2281,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "104308",
@@ -3377,8 +3377,8 @@
       "isin_growth": "INF109K01VU3",
       "isin_reinvestment": "INF109K01VT5",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 196.5754,
-      "nav_date": "24-Dec-2026"
+      "nav": 196.6943,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103344",
@@ -3425,8 +3425,8 @@
       "isin_growth": "INF109K01VS7",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Liquid Fund -",
-      "nav": 100.1887,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.2493,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103341",
@@ -3513,8 +3513,8 @@
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01291",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1001.0001,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.0,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147160",
@@ -3529,24 +3529,24 @@
       "isin_growth": "INF00XX01283",
       "isin_reinvestment": "-",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1498.3886,
-      "nav_date": "24-Dec-2026"
+      "nav": 1499.2528,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147163",
       "isin_growth": "INF00XX01358",
       "isin_reinvestment": "INF00XX01325",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1005.4732,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.1924,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147159",
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01309",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1001.249,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.8268,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147162",
@@ -3562,7 +3562,7 @@
       "isin_reinvestment": "INF00XX01200",
       "scheme_name": "ITI Liquid Fund",
       "nav": 1001.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147155",
@@ -3577,24 +3577,24 @@
       "isin_growth": "INF00XX01192",
       "isin_reinvestment": "-",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1483.0881,
-      "nav_date": "24-Dec-2026"
+      "nav": 1483.9338,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147156",
       "isin_growth": "INF00XX01267",
       "isin_reinvestment": "INF00XX01234",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1000.8951,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.2028,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147164",
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01218",
       "scheme_name": "ITI Liquid Fund",
-      "nav": 1001.2464,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.8176,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120248",
@@ -3602,31 +3602,31 @@
       "isin_reinvestment": "INF767K01DM3",
       "scheme_name": "LIC MF Liquid Fund",
       "nav": 1035.2975,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120249",
       "isin_growth": "INF767K01DN1",
       "isin_reinvestment": "-",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 5247.7676,
-      "nav_date": "24-Dec-2026"
+      "nav": 5250.981,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151930",
       "isin_growth": "INF397L01AK7",
       "isin_reinvestment": "INF397L01AJ9",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 1273.2584,
-      "nav_date": "24-Dec-2026"
+      "nav": 1274.038,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151932",
       "isin_growth": "INF397L01AM3",
       "isin_reinvestment": "INF397L01AL5",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 1137.8422,
-      "nav_date": "24-Dec-2026"
+      "nav": 1138.539,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101184",
@@ -3634,31 +3634,31 @@
       "isin_reinvestment": "INF767K01IR1",
       "scheme_name": "LIC MF Liquid Fund",
       "nav": 1000.1751,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101185",
       "isin_growth": "INF767K01IS9",
       "isin_reinvestment": "-",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 5167.0504,
-      "nav_date": "24-Dec-2026"
+      "nav": 5170.1845,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151928",
       "isin_growth": "INF397L01976",
       "isin_reinvestment": "INF397L01968",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 1251.1693,
-      "nav_date": "24-Dec-2026"
+      "nav": 1251.9282,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151927",
       "isin_growth": "INF397L01950",
       "isin_reinvestment": "INF397L01943",
       "scheme_name": "LIC MF Liquid Fund",
-      "nav": 1002.3492,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.9572,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145834",
@@ -3794,23 +3794,23 @@
       "isin_reinvestment": "INF959L01GK1",
       "scheme_name": "Navi Liquid Fund",
       "nav": 10.0129,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119161",
       "isin_growth": "INF959L01GG9",
       "isin_reinvestment": "INF959L01GH7",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 10.0583,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.0182,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119162",
       "isin_growth": "INF959L01GI5",
       "isin_reinvestment": "INF959L01GJ3",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 10.0087,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.0144,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112645",
@@ -3818,39 +3818,39 @@
       "isin_reinvestment": "INF959L01GM7",
       "scheme_name": "Navi Liquid Fund",
       "nav": 10.0129,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112647",
       "isin_growth": "INF959L01GN5",
       "isin_reinvestment": "INF959L01GO3",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 10.0578,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.0181,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112646",
       "isin_growth": "INF959L01GP0",
       "isin_reinvestment": "INF959L01GQ8",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 10.0091,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.0147,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119164",
       "isin_growth": "INF959L01GF1",
       "isin_reinvestment": "-",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 31.1266,
-      "nav_date": "24-Dec-2026"
+      "nav": 31.1443,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112636",
       "isin_growth": "INF959L01GL9",
       "isin_reinvestment": "-",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 30.8271,
-      "nav_date": "24-Dec-2026"
+      "nav": 30.8444,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140437",
@@ -3858,15 +3858,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Navi Liquid Fund",
       "nav": 10.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139386",
       "isin_growth": "INF959L01CN4",
       "isin_reinvestment": "-",
       "scheme_name": "Navi Liquid Fund",
-      "nav": 31.0297,
-      "nav_date": "24-Dec-2026"
+      "nav": 31.0475,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100852",
@@ -3874,7 +3874,7 @@
       "isin_reinvestment": "INF204K01UM1",
       "scheme_name": "Nippon India Liquid Fund",
       "nav": 1528.74,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118695",
@@ -3882,63 +3882,63 @@
       "isin_reinvestment": "INF204K01ZG2",
       "scheme_name": "Nippon India Liquid Fund",
       "nav": 1528.74,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118696",
       "isin_growth": "INF204K01ZI8",
       "isin_reinvestment": "INF204K01ZJ6",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1595.6023,
-      "nav_date": "24-Dec-2026"
+      "nav": 1596.5792,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118698",
       "isin_growth": "INF204K01ZK4",
       "isin_reinvestment": "INF204K01ZL2",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1005.1114,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.7268,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118700",
       "isin_growth": "INF204KC1FN6",
       "isin_reinvestment": "INF204K01ZM0",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1530.3528,
-      "nav_date": "24-Dec-2026"
+      "nav": 1531.2897,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118701",
       "isin_growth": "INF204K01ZH0",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 7080.2175,
-      "nav_date": "24-Dec-2026"
+      "nav": 7084.5523,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100855",
       "isin_growth": "INF204K01UO7",
       "isin_reinvestment": "INF204K01UP4",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1592.0574,
-      "nav_date": "24-Dec-2026"
+      "nav": 1593.0088,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112340",
       "isin_growth": "INF204K01UQ2",
       "isin_reinvestment": "INF204K01UR0",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1005.0812,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.6818,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100837",
       "isin_growth": "INF204K01UL3",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 6179.2608,
-      "nav_date": "24-Dec-2026"
+      "nav": 6182.9281,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100842",
@@ -3946,47 +3946,47 @@
       "isin_reinvestment": "INF204K01UJ7",
       "scheme_name": "Nippon India Liquid Fund",
       "nav": 1524.28,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100843",
       "isin_growth": "INF204K01UT6",
       "isin_reinvestment": "INF204K01UU4",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1333.2981,
-      "nav_date": "24-Dec-2026"
+      "nav": 1334.0894,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100844",
       "isin_growth": "INF204K01UV2",
       "isin_reinvestment": "INF204K01UW0",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1214.0715,
-      "nav_date": "24-Dec-2026"
+      "nav": 1214.7921,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100838",
       "isin_growth": "-",
       "isin_reinvestment": "INF204K01UK5",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1034.1899,
-      "nav_date": "24-Dec-2026"
+      "nav": 1034.8036,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100853",
       "isin_growth": "INF204KC1FM8",
       "isin_reinvestment": "INF204K01US8",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 1530.3471,
-      "nav_date": "24-Dec-2026"
+      "nav": 1531.2617,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100851",
       "isin_growth": "INF204K01UN9",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Liquid Fund",
-      "nav": 6975.7115,
-      "nav_date": "24-Dec-2026"
+      "nav": 6979.8805,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100849",
@@ -4234,31 +4234,31 @@
       "isin_reinvestment": "INF879O01118",
       "scheme_name": "Parag Parikh Liquid Fund",
       "nav": 1000.5405,
-      "nav_date": "26-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143269",
       "isin_growth": "INF879O01068",
       "isin_reinvestment": "-",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1598.9243,
-      "nav_date": "26-Dec-2026"
+      "nav": 1599.2453,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143262",
       "isin_growth": "INF879O01076",
       "isin_reinvestment": "INF879O01084",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1007.9516,
-      "nav_date": "26-Dec-2026"
+      "nav": 1008.154,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143265",
       "isin_growth": "-",
       "isin_reinvestment": "INF879O01134",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1001.7778,
-      "nav_date": "26-Dec-2026"
+      "nav": 1001.979,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143264",
@@ -4266,95 +4266,95 @@
       "isin_reinvestment": "INF879O01126",
       "scheme_name": "Parag Parikh Liquid Fund",
       "nav": 1000.5404,
-      "nav_date": "26-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143260",
       "isin_growth": "INF879O01035",
       "isin_reinvestment": "-",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1585.1459,
-      "nav_date": "26-Dec-2026"
+      "nav": 1585.4601,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143261",
       "isin_growth": "INF879O01043",
       "isin_reinvestment": "INF879O01050",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1007.884,
-      "nav_date": "26-Dec-2026"
+      "nav": 1008.0838,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "143266",
       "isin_growth": "-",
       "isin_reinvestment": "INF879O01142",
       "scheme_name": "Parag Parikh Liquid Fund",
-      "nav": 1001.7636,
-      "nav_date": "26-Dec-2026"
+      "nav": 1001.9622,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120837",
       "isin_growth": "INF966L01820",
       "isin_reinvestment": "-",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 46.2502,
-      "nav_date": "24-Dec-2026"
+      "nav": 46.2776,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103225",
       "isin_growth": "INF966L01317",
       "isin_reinvestment": "-",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 44.8787,
-      "nav_date": "24-Dec-2026"
+      "nav": 44.9042,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120838",
       "isin_growth": "INF966L01796",
       "isin_reinvestment": "INF966L01812",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 15.8528,
-      "nav_date": "24-Dec-2026"
+      "nav": 15.8621,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103228",
       "isin_growth": "INF966L01291",
       "isin_reinvestment": "INF966L01309",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 15.2194,
-      "nav_date": "24-Dec-2026"
+      "nav": 15.2281,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120839",
       "isin_growth": "INF966L01788",
       "isin_reinvestment": "INF966L01804",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 14.7331,
-      "nav_date": "24-Dec-2026"
+      "nav": 14.7418,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103227",
       "isin_growth": "INF966L01499",
       "isin_reinvestment": "INF966L01283",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 14.5277,
-      "nav_date": "24-Dec-2026"
+      "nav": 14.536,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120836",
       "isin_growth": "-",
       "isin_reinvestment": "INF966L01770",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 13.1238,
-      "nav_date": "24-Dec-2026"
+      "nav": 13.1315,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103226",
       "isin_growth": "-",
       "isin_reinvestment": "INF966L01275",
       "scheme_name": "Quant Liquid Fund",
-      "nav": 12.5619,
-      "nav_date": "24-Dec-2026"
+      "nav": 12.5691,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148513",
@@ -4473,80 +4473,80 @@
       "isin_growth": "INF200K01UR8",
       "isin_reinvestment": "INF200K01US6",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1475.6205,
-      "nav_date": "24-Dec-2026"
+      "nav": 1475.918,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "119805",
       "isin_growth": "-",
       "isin_reinvestment": "INF200K01UQ0",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1144.0475,
-      "nav_date": "24-Dec-2026"
+      "nav": 1144.2781,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "119799",
       "isin_growth": "INF200K01UU2",
       "isin_reinvestment": "INF200K01UV0",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1385.4972,
-      "nav_date": "24-Dec-2026"
+      "nav": 1385.7765,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "119800",
       "isin_growth": "INF200K01UT4",
       "isin_reinvestment": "-",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 4518.8149,
-      "nav_date": "24-Dec-2026"
+      "nav": 4519.7258,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105274",
       "isin_growth": "INF200K01LU1",
       "isin_reinvestment": "-",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 4508.5608,
-      "nav_date": "24-Dec-2026"
+      "nav": 4509.4578,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105275",
       "isin_growth": "-",
       "isin_reinvestment": "INF200K01LR7",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1448.4399,
-      "nav_date": "24-Dec-2026"
+      "nav": 1448.7282,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105281",
       "isin_growth": "-",
       "isin_reinvestment": "INF200K01LX5",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1140.7352,
-      "nav_date": "24-Dec-2026"
+      "nav": 1140.9622,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105283",
       "isin_growth": "INF200K01LY3",
       "isin_reinvestment": "INF200K01LZ0",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1465.7659,
-      "nav_date": "24-Dec-2026"
+      "nav": 1466.0576,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105282",
       "isin_growth": "INF200K01MB9",
       "isin_reinvestment": "INF200K01MC7",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 1378.6058,
-      "nav_date": "24-Dec-2026"
+      "nav": 1378.8802,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "105280",
       "isin_growth": "INF200K01MA1",
       "isin_reinvestment": "-",
       "scheme_name": "SBI LIQUID FUND",
-      "nav": 4466.3287,
-      "nav_date": "24-Dec-2026"
+      "nav": 4467.2175,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "149744",
@@ -4585,32 +4585,32 @@
       "isin_growth": "INF173K01GU0",
       "isin_reinvestment": "-",
       "scheme_name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
-      "nav": 2556.4487,
-      "nav_date": "24-Dec-2026"
+      "nav": 2557.994,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149660",
       "isin_growth": "INF173K01DD3",
       "isin_reinvestment": "INF173K01DE1",
       "scheme_name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
-      "nav": 1052.3215,
-      "nav_date": "24-Dec-2026"
+      "nav": 1052.9383,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149662",
       "isin_growth": "INF173K01GV8",
       "isin_reinvestment": "INF173K01GW6",
       "scheme_name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
-      "nav": 1056.3865,
-      "nav_date": "24-Dec-2026"
+      "nav": 1057.0251,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149661",
       "isin_growth": "INF173K01DA9",
       "isin_reinvestment": "-",
       "scheme_name": "Sundaram Liquid Fund (Formerly Known as Principal Cash Management Fund)",
-      "nav": 2519.1575,
-      "nav_date": "24-Dec-2026"
+      "nav": 2520.6341,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149738",
@@ -4673,24 +4673,24 @@
       "isin_growth": "-",
       "isin_reinvestment": "INF277KA1EE2",
       "scheme_name": "Tata Liquid Fund",
-      "nav": 1070.752,
-      "nav_date": "24-Dec-2026"
+      "nav": 1071.413,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153688",
       "isin_growth": "-",
       "isin_reinvestment": "INF277KA1EF9",
       "scheme_name": "Tata Liquid Fund",
-      "nav": 1065.6442,
-      "nav_date": "24-Dec-2026"
+      "nav": 1066.2881,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102672",
       "isin_growth": "INF277K01YD8",
       "isin_reinvestment": "-",
       "scheme_name": "Tata Liquid Fund",
-      "nav": 4501.3622,
-      "nav_date": "24-Dec-2026"
+      "nav": 4504.0819,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119862",
@@ -4698,15 +4698,15 @@
       "isin_reinvestment": "INF277K012D2",
       "scheme_name": "Tata Liquid Fund",
       "nav": 1001.5187,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119861",
       "isin_growth": "INF277K01YE6",
       "isin_reinvestment": "-",
       "scheme_name": "Tata Liquid Fund",
-      "nav": 4563.7298,
-      "nav_date": "24-Dec-2026"
+      "nav": 4566.5472,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101714",
@@ -4714,7 +4714,7 @@
       "isin_reinvestment": "INF277K011D4",
       "scheme_name": "Tata Liquid Fund",
       "nav": 1001.5157,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "104240",
@@ -4738,31 +4738,31 @@
       "isin_reinvestment": "INF2F0001073",
       "scheme_name": "The Wealth Company Liquid Fund",
       "nav": 1002.0034,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153883",
       "isin_growth": "INF2F0001081",
       "isin_reinvestment": "-",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1079.5486,
-      "nav_date": "24-Dec-2026"
+      "nav": 1080.2071,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153884",
       "isin_growth": "INF2F0001107",
       "isin_reinvestment": "INF2F0001099",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1007.2016,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.0001,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153889",
       "isin_growth": "INF2F0001123",
       "isin_reinvestment": "INF2F0001115",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1002.2685,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.8803,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153886",
@@ -4770,111 +4770,111 @@
       "isin_reinvestment": "INF2F0001131",
       "scheme_name": "The Wealth Company Liquid Fund",
       "nav": 1002.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153888",
       "isin_growth": "INF2F0001149",
       "isin_reinvestment": "-",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1077.4584,
-      "nav_date": "24-Dec-2026"
+      "nav": 1078.1001,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153890",
       "isin_growth": "INF2F0001164",
       "isin_reinvestment": "INF2F0001156",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1007.0348,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.0,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153885",
       "isin_growth": "INF2F0001180",
       "isin_reinvestment": "INF2F0001172",
       "scheme_name": "The Wealth Company Liquid Fund",
-      "nav": 1002.2435,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.8403,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148842",
       "isin_growth": "-",
       "isin_reinvestment": "INF0GCD01263",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1312.836,
-      "nav_date": "24-Dec-2026"
+      "nav": 1313.4369,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148841",
       "isin_growth": "INF0GCD01255",
       "isin_reinvestment": "-",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1399.0561,
-      "nav_date": "24-Dec-2026"
+      "nav": 1399.9155,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148839",
       "isin_growth": "INF0GCD01305",
       "isin_reinvestment": "INF0GCD01297",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1239.9689,
-      "nav_date": "24-Dec-2026"
+      "nav": 1238.7297,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148837",
       "isin_growth": "INF0GCD01271",
       "isin_reinvestment": "INF0GCD01289",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1266.1831,
-      "nav_date": "24-Dec-2026"
+      "nav": 1266.9608,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148834",
       "isin_growth": "-",
       "isin_reinvestment": "INF0GCD01206",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1236.4786,
-      "nav_date": "24-Dec-2026"
+      "nav": 1237.0023,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148833",
       "isin_growth": "INF0GCD01198",
       "isin_reinvestment": "-",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1387.0908,
-      "nav_date": "24-Dec-2026"
+      "nav": 1387.9262,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148843",
       "isin_growth": "INF0GCD01248",
       "isin_reinvestment": "INF0GCD01230",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1229.2772,
-      "nav_date": "24-Dec-2026"
+      "nav": 1228.0168,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148836",
       "isin_growth": "INF0GCD01214",
       "isin_reinvestment": "INF0GCD01222",
       "scheme_name": "TRUSTMF Liquid Fund",
-      "nav": 1211.0711,
-      "nav_date": "24-Dec-2026"
+      "nav": 1211.8008,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153570",
       "isin_growth": "INF1MIY01056",
       "isin_reinvestment": "-",
       "scheme_name": "UNIFI LIQUID FUND",
-      "nav": 1091.6804,
-      "nav_date": "24-Dec-2026"
+      "nav": 1092.2177,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153571",
       "isin_growth": "INF1MIY01064",
       "isin_reinvestment": "-",
       "scheme_name": "UNIFI LIQUID FUND",
-      "nav": 1090.6088,
-      "nav_date": "24-Dec-2026"
+      "nav": 1091.1402,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115401",
@@ -4882,71 +4882,71 @@
       "isin_reinvestment": "INF582M01021",
       "scheme_name": "Union Liquid Fund",
       "nav": 1001.4576,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119301",
       "isin_growth": "-",
       "isin_reinvestment": "INF582M01682",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1005.9572,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.5722,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119305",
       "isin_growth": "INF582M01724",
       "isin_reinvestment": "INF582M01708",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1003.7431,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.3568,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119303",
       "isin_growth": "INF582M01674",
       "isin_reinvestment": "-",
       "scheme_name": "Union Liquid Fund",
-      "nav": 2789.0026,
-      "nav_date": "24-Dec-2026"
+      "nav": 2790.7078,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119302",
       "isin_growth": "INF582M01732",
       "isin_reinvestment": "INF582M01716",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1006.4233,
-      "nav_date": "24-Dec-2026"
+      "nav": 1007.0386,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119304",
       "isin_growth": "-",
       "isin_reinvestment": "INF582M01690",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1001.6467,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.2616,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115399",
       "isin_growth": "INF582M01062",
       "isin_reinvestment": "INF582M01047",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1003.6929,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.2983,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115398",
       "isin_growth": "INF582M01013",
       "isin_reinvestment": "-",
       "scheme_name": "Union Liquid Fund",
-      "nav": 2751.3816,
-      "nav_date": "24-Dec-2026"
+      "nav": 2753.0411,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115400",
       "isin_growth": "INF582M01070",
       "isin_reinvestment": "INF582M01054",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1005.917,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.5237,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "142345",
@@ -4985,8 +4985,8 @@
       "isin_growth": "-",
       "isin_reinvestment": "INF582M01039",
       "scheme_name": "Union Liquid Fund",
-      "nav": 1001.8893,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.4937,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101642",
@@ -6330,39 +6330,39 @@
       "isin_reinvestment": "INF194KB1470",
       "scheme_name": "BANDHAN Overnight Fund",
       "nav": 1000.0098,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146191",
       "isin_growth": "INF194KB1447",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1492.8106,
-      "nav_date": "24-Dec-2026"
+      "nav": 1493.5585,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146183",
       "isin_growth": "INF194KB1496",
       "isin_reinvestment": "INF194KB1504",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1004.3889,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.8933,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146184",
       "isin_growth": "INF194KB1520",
       "isin_reinvestment": "INF194KB1538",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1360.4066,
-      "nav_date": "24-Dec-2026"
+      "nav": 1361.0882,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146192",
       "isin_growth": "INF194KB1553",
       "isin_reinvestment": "INF194KB1561",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1001.0124,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.5096,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146188",
@@ -6370,39 +6370,39 @@
       "isin_reinvestment": "INF194KB1348",
       "scheme_name": "BANDHAN Overnight Fund",
       "nav": 1000.0098,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146187",
       "isin_growth": "INF194KB1314",
       "isin_reinvestment": "-",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1480.1815,
-      "nav_date": "24-Dec-2026"
+      "nav": 1480.9109,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146185",
       "isin_growth": "INF194KB1363",
       "isin_reinvestment": "INF194KB1371",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1004.3342,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.8302,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146189",
       "isin_growth": "INF194KB1421",
       "isin_reinvestment": "INF194KB1439",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1001.9197,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.4276,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146186",
       "isin_growth": "INF194KB1397",
       "isin_reinvestment": "INF194KB1405",
       "scheme_name": "BANDHAN Overnight Fund",
-      "nav": 1354.3889,
-      "nav_date": "24-Dec-2026"
+      "nav": 1355.0569,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147951",
@@ -6505,8 +6505,8 @@
       "isin_growth": "INF740KA1MC8",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
-      "nav": 1499.2192,
-      "nav_date": "24-Dec-2026"
+      "nav": 1499.9672,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146065",
@@ -6514,7 +6514,7 @@
       "isin_reinvestment": "INF740KA1OR2",
       "scheme_name": "DSP Overnight Fund",
       "nav": 1000.0099,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146064",
@@ -6529,8 +6529,8 @@
       "isin_growth": "INF740KA1MB0",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
-      "nav": 1489.798,
-      "nav_date": "24-Dec-2026"
+      "nav": 1490.5325,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146066",
@@ -6538,15 +6538,15 @@
       "isin_reinvestment": "INF740KA1OU6",
       "scheme_name": "DSP Overnight Fund",
       "nav": 1000.0099,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146063",
       "isin_growth": "INF740KA1OV4",
       "isin_reinvestment": "INF740KA1OW2",
       "scheme_name": "DSP Overnight Fund",
-      "nav": 1001.0619,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.1747,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149313",
@@ -6554,15 +6554,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
       "nav": 10.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149312",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
-      "nav": 13.3547,
-      "nav_date": "24-Dec-2026"
+      "nav": 13.3613,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149311",
@@ -6570,71 +6570,71 @@
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
       "nav": 10.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149310",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Overnight Fund",
-      "nav": 13.3547,
-      "nav_date": "24-Dec-2026"
+      "nav": 13.3613,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147551",
       "isin_growth": "INF754K01KD5",
       "isin_reinvestment": "INF754K01KC7",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1376.6795,
-      "nav_date": "24-Dec-2026"
+      "nav": 1377.3601,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147557",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01JW7",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1000.2666,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.267,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147550",
       "isin_growth": "INF754K01JZ0",
       "isin_reinvestment": "INF754K01JY3",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1364.2236,
-      "nav_date": "24-Dec-2026"
+      "nav": 1364.9039,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147570",
       "isin_growth": "INF754K01JV9",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1447.7631,
-      "nav_date": "24-Dec-2026"
+      "nav": 1448.4787,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147554",
       "isin_growth": "INF754K01KB9",
       "isin_reinvestment": "INF754K01KA1",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1062.3921,
-      "nav_date": "24-Dec-2026"
+      "nav": 1057.8592,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147558",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01JX5",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1378.7737,
-      "nav_date": "24-Dec-2026"
+      "nav": 1379.4553,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147556",
       "isin_growth": "INF754K01KM6",
       "isin_reinvestment": "INF754K01KL8",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1370.3766,
-      "nav_date": "24-Dec-2026"
+      "nav": 1371.0479,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147552",
@@ -6642,39 +6642,39 @@
       "isin_reinvestment": "INF754K01KF0",
       "scheme_name": "Edelweiss Overnight Fund",
       "nav": 1008.3848,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147549",
       "isin_growth": "INF754K01KI4",
       "isin_reinvestment": "INF754K01KH6",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1096.9263,
-      "nav_date": "24-Dec-2026"
+      "nav": 1097.4641,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147569",
       "isin_growth": "INF754K01KE3",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1441.9199,
-      "nav_date": "24-Dec-2026"
+      "nav": 1442.6266,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147555",
       "isin_growth": "INF754K01KK0",
       "isin_reinvestment": "INF754K01KJ2",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1009.0371,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.7719,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147553",
       "isin_growth": "-",
       "isin_reinvestment": "INF754K01KG8",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1016.8852,
-      "nav_date": "24-Dec-2026"
+      "nav": 1017.3836,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149476",
@@ -6682,15 +6682,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149477",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1324.6242,
-      "nav_date": "24-Dec-2026"
+      "nav": 1325.2789,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149479",
@@ -6698,15 +6698,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149478",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Overnight Fund",
-      "nav": 1324.6225,
-      "nav_date": "24-Dec-2026"
+      "nav": 1325.2772,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147215",
@@ -6745,16 +6745,16 @@
       "isin_growth": "INF090I01SO8",
       "isin_reinvestment": "-",
       "scheme_name": "Franklin India Overnight Fund",
-      "nav": 1455.0097,
-      "nav_date": "24-Dec-2026"
+      "nav": 1455.2448,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "147214",
       "isin_growth": "INF090I01SS9",
       "isin_reinvestment": "-",
       "scheme_name": "Franklin India Overnight Fund",
-      "nav": 1460.3873,
-      "nav_date": "24-Dec-2026"
+      "nav": 1460.6251,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "149445",
@@ -6794,23 +6794,23 @@
       "isin_reinvestment": "INF179KB1HY1",
       "scheme_name": "HDFC Overnight Fund",
       "nav": 1042.66,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101996",
       "isin_growth": "INF179KB1HS3",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Overnight Fund",
-      "nav": 4102.6367,
-      "nav_date": "24-Dec-2026"
+      "nav": 4104.6232,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119110",
       "isin_growth": "INF179KB1HT1",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC Overnight Fund",
-      "nav": 4148.084,
-      "nav_date": "24-Dec-2026"
+      "nav": 4150.1243,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101997",
@@ -6818,7 +6818,7 @@
       "isin_reinvestment": "INF179KB1IF8",
       "scheme_name": "HDFC Overnight Fund",
       "nav": 1042.66,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145546",
@@ -6834,7 +6834,7 @@
       "isin_reinvestment": "INF109KC18E1",
       "scheme_name": "ICICI Prudential Overnight Fund",
       "nav": 1000.005,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145550",
@@ -6850,7 +6850,7 @@
       "isin_reinvestment": "INF109KC12G9",
       "scheme_name": "ICICI Prudential Overnight Fund",
       "nav": 1000.005,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145541",
@@ -6865,8 +6865,8 @@
       "isin_growth": "INF109KC11G1",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1508.1818,
-      "nav_date": "24-Dec-2026"
+      "nav": 1508.9282,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145545",
@@ -6898,15 +6898,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149408",
       "isin_growth": "INF109KC16H8",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1330.6955,
-      "nav_date": "24-Dec-2026"
+      "nav": 1331.3541,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149409",
@@ -6914,23 +6914,23 @@
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149410",
       "isin_growth": "INF109KC15H0",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1330.706,
-      "nav_date": "24-Dec-2026"
+      "nav": 1331.3646,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145539",
       "isin_growth": "INF109KC16G0",
       "isin_reinvestment": "INF109KC15G2",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1000.5028,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.9979,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145540",
@@ -6945,8 +6945,8 @@
       "isin_growth": "INF109KC17E3",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1498.2573,
-      "nav_date": "24-Dec-2026"
+      "nav": 1498.9914,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145549",
@@ -6977,8 +6977,8 @@
       "isin_growth": "INF109KC12F1",
       "isin_reinvestment": "INF109KC11F3",
       "scheme_name": "ICICI Prudential Overnight Fund",
-      "nav": 1000.4982,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.9884,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147707",
@@ -6993,8 +6993,8 @@
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01572",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1001.0004,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.0002,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147710",
@@ -7009,24 +7009,24 @@
       "isin_growth": "INF00XX01564",
       "isin_reinvestment": "-",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1414.3057,
-      "nav_date": "24-Dec-2026"
+      "nav": 1414.9786,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147717",
       "isin_growth": "INF00XX01630",
       "isin_reinvestment": "INF00XX01606",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1005.3664,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.1586,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147711",
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01580",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1001.3164,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.7979,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147715",
@@ -7041,8 +7041,8 @@
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01481",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1001.0001,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.9999,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147716",
@@ -7057,40 +7057,40 @@
       "isin_growth": "INF00XX01473",
       "isin_reinvestment": "-",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1404.3007,
-      "nav_date": "24-Dec-2026"
+      "nav": 1404.9597,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147718",
       "isin_growth": "INF00XX01549",
       "isin_reinvestment": "INF00XX01515",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1005.0,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.0714,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147712",
       "isin_growth": "-",
       "isin_reinvestment": "INF00XX01499",
       "scheme_name": "ITI Overnight Fund",
-      "nav": 1001.309,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.7789,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146141",
       "isin_growth": "INF174KA1BF9",
       "isin_reinvestment": "-",
       "scheme_name": "Kotak Overnight Fund",
-      "nav": 1493.4133,
-      "nav_date": "24-Dec-2026"
+      "nav": 1494.1589,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146142",
       "isin_growth": "INF174KA1BC6",
       "isin_reinvestment": "-",
       "scheme_name": "Kotak Overnight Fund",
-      "nav": 1482.5346,
-      "nav_date": "24-Dec-2026"
+      "nav": 1483.2674,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146140",
@@ -7098,7 +7098,7 @@
       "isin_reinvestment": "INF174KA1BE2",
       "scheme_name": "Kotak Overnight Fund",
       "nav": 1003.6055,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146138",
@@ -7106,71 +7106,71 @@
       "isin_reinvestment": "INF174KA1BB8",
       "scheme_name": "Kotak Overnight Fund",
       "nav": 1004.7568,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147516",
       "isin_growth": "-",
       "isin_reinvestment": "INF767K01QG7",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1143.6358,
-      "nav_date": "24-Dec-2026"
+      "nav": 1144.1975,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147515",
       "isin_growth": "INF767K01QI3",
       "isin_reinvestment": "-",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1450.817,
-      "nav_date": "24-Dec-2026"
+      "nav": 1451.5304,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147513",
       "isin_growth": "INF767K01QE2",
       "isin_reinvestment": "INF767K01QF9",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1450.8738,
-      "nav_date": "24-Dec-2026"
+      "nav": 1451.5872,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147514",
       "isin_growth": "-",
       "isin_reinvestment": "INF767K01QH5",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1117.5747,
-      "nav_date": "24-Dec-2026"
+      "nav": 1118.128,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147517",
       "isin_growth": "-",
       "isin_reinvestment": "INF767K01QB8",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1143.4747,
-      "nav_date": "24-Dec-2026"
+      "nav": 1144.0327,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147519",
       "isin_growth": "INF767K01QD4",
       "isin_reinvestment": "-",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1438.3708,
-      "nav_date": "24-Dec-2026"
+      "nav": 1439.0725,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147512",
       "isin_growth": "INF767K01PZ9",
       "isin_reinvestment": "INF767K01QA0",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1272.1781,
-      "nav_date": "24-Dec-2026"
+      "nav": 1272.7994,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147518",
       "isin_growth": "-",
       "isin_reinvestment": "INF767K01QC6",
       "scheme_name": "LIC MF Overnight Fund",
-      "nav": 1179.6507,
-      "nav_date": "24-Dec-2026"
+      "nav": 1180.2264,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147563",
@@ -7226,7 +7226,7 @@
       "isin_reinvestment": "INF204KB1Q73",
       "scheme_name": "Nippon India Overnight Fund",
       "nav": 100.005,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145812",
@@ -7234,71 +7234,71 @@
       "isin_reinvestment": "INF204KB1R49",
       "scheme_name": "Nippon India Overnight Fund",
       "nav": 100.005,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145810",
       "isin_growth": "INF204KB1R31",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 150.3644,
-      "nav_date": "24-Dec-2026"
+      "nav": 150.4403,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145824",
       "isin_growth": "INF204KB1R64",
       "isin_reinvestment": "INF204KB1R72",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.5869,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.6376,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145825",
       "isin_growth": "INF204KB1R80",
       "isin_reinvestment": "INF204KB1R98",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.3876,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.4383,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145823",
       "isin_growth": "-",
       "isin_reinvestment": "INF204KB1R56",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.1039,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.1545,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145827",
       "isin_growth": "INF204KB1Q99",
       "isin_reinvestment": "INF204KB1R07",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.5718,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.6219,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145833",
       "isin_growth": "INF204KB1R15",
       "isin_reinvestment": "INF204KB1R23",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.3841,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.4341,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145811",
       "isin_growth": "INF204KB1Q65",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 149.2733,
-      "nav_date": "24-Dec-2026"
+      "nav": 149.3477,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145826",
       "isin_growth": "-",
       "isin_reinvestment": "INF204KB1Q81",
       "scheme_name": "Nippon India Overnight Fund",
-      "nav": 100.1026,
-      "nav_date": "24-Dec-2026"
+      "nav": 100.1525,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147605",
@@ -7353,32 +7353,32 @@
       "isin_growth": "INF966L01AZ7",
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
-      "nav": 12.7736,
-      "nav_date": "24-Dec-2026"
+      "nav": 12.7796,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151195",
       "isin_growth": "INF966L01BC4",
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
-      "nav": 12.723,
-      "nav_date": "24-Dec-2026"
+      "nav": 12.729,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151193",
       "isin_growth": "INF966L01BA8",
       "isin_reinvestment": "INF966L01BB6",
       "scheme_name": "quant Overnight Fund",
-      "nav": 12.7787,
-      "nav_date": "24-Dec-2026"
+      "nav": 12.7847,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151191",
       "isin_growth": "INF966L01BD2",
       "isin_reinvestment": "INF966L01BE0",
       "scheme_name": "quant Overnight Fund",
-      "nav": 12.7111,
-      "nav_date": "24-Dec-2026"
+      "nav": 12.7171,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154083",
@@ -7386,15 +7386,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
       "nav": 10.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154086",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
-      "nav": 10.5253,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.5303,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154085",
@@ -7402,135 +7402,135 @@
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
       "nav": 10.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154084",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "quant Overnight Fund",
-      "nav": 10.5207,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.5257,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119831",
       "isin_growth": "-",
       "isin_reinvestment": "INF200K01TJ7",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 1412.3694,
-      "nav_date": "24-Dec-2026"
+      "nav": 1412.6022,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "119833",
       "isin_growth": "INF200K01TK5",
       "isin_reinvestment": "-",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 4550.3412,
-      "nav_date": "24-Dec-2026"
+      "nav": 4551.0912,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "119832",
       "isin_growth": "INF200K01TL3",
       "isin_reinvestment": "INF200K01TM1",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 1442.2318,
-      "nav_date": "24-Dec-2026"
+      "nav": 1442.4695,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "114297",
       "isin_growth": "-",
       "isin_reinvestment": "INF200K01LN6",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 1405.5517,
-      "nav_date": "24-Dec-2026"
+      "nav": 1405.7816,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "101206",
       "isin_growth": "INF200K01LQ9",
       "isin_reinvestment": "-",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 4487.7409,
-      "nav_date": "24-Dec-2026"
+      "nav": 4488.4748,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "103140",
       "isin_growth": "INF200K01LO4",
       "isin_reinvestment": "INF200K01LP1",
       "scheme_name": "SBI OVERNIGHT FUND",
-      "nav": 1435.1639,
-      "nav_date": "24-Dec-2026"
+      "nav": 1435.3986,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "146978",
       "isin_growth": "-",
       "isin_reinvestment": "INF277K019T3",
       "scheme_name": "Tata Overnight Fund",
-      "nav": 1000.0017,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.0004,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146979",
       "isin_growth": "-",
       "isin_reinvestment": "INF277K017T7",
       "scheme_name": "Tata Overnight Fund",
-      "nav": 1000.0017,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.0005,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146980",
       "isin_growth": "INF277K018T5",
       "isin_reinvestment": "-",
       "scheme_name": "Tata Overnight Fund",
-      "nav": 1477.8199,
-      "nav_date": "24-Dec-2026"
+      "nav": 1478.5504,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146977",
       "isin_growth": "INF277K016T9",
       "isin_reinvestment": "-",
       "scheme_name": "Tata Overnight Fund",
-      "nav": 1464.7666,
-      "nav_date": "24-Dec-2026"
+      "nav": 1465.4749,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149796",
       "isin_growth": "-",
       "isin_reinvestment": "INF0GCD01461",
       "scheme_name": "TRUSTMF Overnight Fund",
-      "nav": 1294.281,
-      "nav_date": "24-Dec-2026"
+      "nav": 1294.7455,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149797",
       "isin_growth": "INF0GCD01453",
       "isin_reinvestment": "-",
       "scheme_name": "TRUSTMF Overnight Fund",
-      "nav": 1322.7382,
-      "nav_date": "24-Dec-2026"
+      "nav": 1323.376,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149798",
       "isin_growth": "-",
       "isin_reinvestment": "INF0GCD01446",
       "scheme_name": "TRUSTMF Overnight Fund",
-      "nav": 1272.288,
-      "nav_date": "24-Dec-2026"
+      "nav": 1272.6747,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149795",
       "isin_growth": "INF0GCD01438",
       "isin_reinvestment": "-",
       "scheme_name": "TRUSTMF Overnight Fund",
-      "nav": 1319.4285,
-      "nav_date": "24-Dec-2026"
+      "nav": 1320.059,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153520",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "TRUSTMF Overnight Fund",
-      "nav": 1021.3789,
-      "nav_date": "24-Dec-2026"
+      "nav": 1021.8693,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147002",
@@ -7538,23 +7538,23 @@
       "isin_reinvestment": "INF582M01FB0",
       "scheme_name": "Union Overnight Fund",
       "nav": 1000.8125,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147003",
       "isin_growth": "INF582M01FA2",
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1473.2532,
-      "nav_date": "24-Dec-2026"
+      "nav": 1473.982,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147006",
       "isin_growth": "INF582M01FG9",
       "isin_reinvestment": "INF582M01FE4",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1005.24,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.7367,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146998",
@@ -7562,23 +7562,23 @@
       "isin_reinvestment": "INF582M01FK1",
       "scheme_name": "Union Overnight Fund",
       "nav": 1001.2621,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146997",
       "isin_growth": "INF582M01FJ3",
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1462.0375,
-      "nav_date": "24-Dec-2026"
+      "nav": 1462.7486,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147000",
       "isin_growth": "INF582M01FP0",
       "isin_reinvestment": "INF582M01FN5",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1005.1616,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.6513,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146999",
@@ -7594,15 +7594,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149452",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1326.9524,
-      "nav_date": "24-Dec-2026"
+      "nav": 1327.6087,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149453",
@@ -7610,31 +7610,31 @@
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149454",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Union Overnight Fund",
-      "nav": 1326.9533,
-      "nav_date": "24-Dec-2026"
+      "nav": 1327.6097,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100814",
       "isin_growth": "INF789F01604",
       "isin_reinvestment": "-",
       "scheme_name": "UTI - Overnight Fund",
-      "nav": 3787.6755,
-      "nav_date": "25-Dec-2026"
+      "nav": 3788.9419,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120785",
       "isin_growth": "INF789FB1S71",
       "isin_reinvestment": "-",
       "scheme_name": "UTI - Overnight Fund",
-      "nav": 3831.7333,
-      "nav_date": "25-Dec-2026"
+      "nav": 3833.0266,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "124266",
@@ -7642,15 +7642,15 @@
       "isin_reinvestment": "INF789FB1S89",
       "scheme_name": "UTI - Overnight Fund",
       "nav": 1371.6621,
-      "nav_date": "25-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120786",
       "isin_growth": "INF789FB1T05",
       "isin_reinvestment": "INF789FB1S97",
       "scheme_name": "UTI - Overnight Fund",
-      "nav": 2010.9469,
-      "nav_date": "25-Dec-2026"
+      "nav": 2011.6256,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "124265",
@@ -7658,15 +7658,15 @@
       "isin_reinvestment": "INF789FB1T13",
       "scheme_name": "UTI - Overnight Fund",
       "nav": 1370.8617,
-      "nav_date": "25-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100813",
       "isin_growth": "INF789F01588",
       "isin_reinvestment": "INF789F01596",
       "scheme_name": "UTI - Overnight Fund",
-      "nav": 1951.2786,
-      "nav_date": "25-Dec-2026"
+      "nav": 1951.931,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119496",
@@ -8617,32 +8617,32 @@
       "isin_growth": "INF200K01RA0",
       "isin_reinvestment": "-",
       "scheme_name": "SBI CONTRA FUND",
-      "nav": 420.2557,
-      "nav_date": "23-Dec-2026"
+      "nav": 417.5998,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119724",
       "isin_growth": "INF200K01QY2",
       "isin_reinvestment": "INF200K01QZ9",
       "scheme_name": "SBI CONTRA FUND",
-      "nav": 88.6922,
-      "nav_date": "23-Dec-2026"
+      "nav": 88.1317,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "100915",
       "isin_growth": "INF200K01347",
       "isin_reinvestment": "INF200K01354",
       "scheme_name": "SBI CONTRA FUND",
-      "nav": 65.998,
-      "nav_date": "23-Dec-2026"
+      "nav": 65.5795,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102414",
       "isin_growth": "INF200K01362",
       "isin_reinvestment": "-",
       "scheme_name": "SBI CONTRA FUND",
-      "nav": 380.5993,
-      "nav_date": "23-Dec-2026"
+      "nav": 378.1861,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119507",
@@ -10457,32 +10457,32 @@
       "isin_growth": "INF879O01027",
       "isin_reinvestment": "-",
       "scheme_name": "Parag Parikh Flexi Cap Fund",
-      "nav": 96.3245,
-      "nav_date": "23-Dec-2026"
+      "nav": 95.6431,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153964",
       "isin_growth": "-",
       "isin_reinvestment": "INF879O01308",
       "scheme_name": "Parag Parikh Flexi Cap Fund",
-      "nav": 96.3245,
-      "nav_date": "23-Dec-2026"
+      "nav": 95.6431,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "122640",
       "isin_growth": "INF879O01019",
       "isin_reinvestment": "-",
       "scheme_name": "Parag Parikh Flexi Cap Fund",
-      "nav": 87.603,
-      "nav_date": "23-Dec-2026"
+      "nav": 86.9819,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153965",
       "isin_growth": "-",
       "isin_reinvestment": "INF879O01324",
       "scheme_name": "Parag Parikh Flexi Cap Fund",
-      "nav": 87.6031,
-      "nav_date": "23-Dec-2026"
+      "nav": 86.9819,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "109830",
@@ -11257,32 +11257,32 @@
       "isin_growth": "INF200K01RH5",
       "isin_reinvestment": "INF200K01RI3",
       "scheme_name": "SBI FOCUSED FUND",
-      "nav": 112.0691,
-      "nav_date": "23-Dec-2026"
+      "nav": 111.9155,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119727",
       "isin_growth": "INF200K01RJ1",
       "isin_reinvestment": "-",
       "scheme_name": "SBI FOCUSED FUND",
-      "nav": 459.8832,
-      "nav_date": "23-Dec-2026"
+      "nav": 459.253,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102765",
       "isin_growth": "INF200K01388",
       "isin_reinvestment": "INF200K01396",
       "scheme_name": "SBI FOCUSED FUND",
-      "nav": 74.106,
-      "nav_date": "23-Dec-2026"
+      "nav": 74.0029,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102756",
       "isin_growth": "INF200K01370",
       "isin_reinvestment": "-",
       "scheme_name": "SBI FOCUSED FUND",
-      "nav": 405.1529,
-      "nav_date": "23-Dec-2026"
+      "nav": 404.5893,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149533",
@@ -12017,32 +12017,32 @@
       "isin_growth": "INF200K01UH9",
       "isin_reinvestment": "INF200K01UI7",
       "scheme_name": "SBI LARGE & MIDCAP FUND",
-      "nav": 364.6565,
-      "nav_date": "23-Dec-2026"
+      "nav": 361.515,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "101530",
       "isin_growth": "INF200K01289",
       "isin_reinvestment": "INF200K01297",
       "scheme_name": "SBI LARGE & MIDCAP FUND",
-      "nav": 288.0075,
-      "nav_date": "23-Dec-2026"
+      "nav": 285.5202,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119721",
       "isin_growth": "INF200K01UJ5",
       "isin_reinvestment": "-",
       "scheme_name": "SBI LARGE & MIDCAP FUND",
-      "nav": 699.6216,
-      "nav_date": "23-Dec-2026"
+      "nav": 693.5944,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "103024",
       "isin_growth": "INF200K01305",
       "isin_reinvestment": "-",
       "scheme_name": "SBI LARGE & MIDCAP FUND",
-      "nav": 637.486,
-      "nav_date": "23-Dec-2026"
+      "nav": 631.9806,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119565",
@@ -15337,32 +15337,32 @@
       "isin_growth": "INF754K01SK3",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Technology Fund",
-      "nav": 13.3838,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.1864,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152438",
       "isin_growth": "INF754K01SL1",
       "isin_reinvestment": "INF754K01SM9",
       "scheme_name": "Edelweiss Technology Fund",
-      "nav": 13.3838,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.1864,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152439",
       "isin_growth": "INF754K01SG1",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Technology Fund",
-      "nav": 12.7646,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.5758,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152440",
       "isin_growth": "INF754K01SH9",
       "isin_reinvestment": "INF754K01SI7",
       "scheme_name": "Edelweiss Technology Fund",
-      "nav": 12.7646,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.5758,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "118559",
@@ -16569,32 +16569,32 @@
       "isin_growth": "INF109K01Z71",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential US Bluechip Equity Fund",
-      "nav": 90.39,
-      "nav_date": "23-Dec-2026"
+      "nav": 90.99,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "120185",
       "isin_growth": "INF109K01Z55",
       "isin_reinvestment": "INF109K01Z63",
       "scheme_name": "ICICI Prudential US Bluechip Equity Fund",
-      "nav": 90.38,
-      "nav_date": "23-Dec-2026"
+      "nav": 90.98,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "117620",
       "isin_growth": "INF109K01E35",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential US Bluechip Equity Fund",
-      "nav": 80.02,
-      "nav_date": "23-Dec-2026"
+      "nav": 80.55,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "117619",
       "isin_growth": "INF109K01E43",
       "isin_reinvestment": "INF109K01E50",
       "scheme_name": "ICICI Prudential US Bluechip Equity Fund",
-      "nav": 80.02,
-      "nav_date": "23-Dec-2026"
+      "nav": 80.54,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149321",
@@ -18697,32 +18697,32 @@
       "isin_growth": "INF200KB1AG6",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Quality Fund",
-      "nav": 11.1768,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.0316,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154178",
       "isin_growth": "INF200KB1AH4",
       "isin_reinvestment": "INF200KB1AI2",
       "scheme_name": "SBI Quality Fund",
-      "nav": 11.1768,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.0316,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154175",
       "isin_growth": "INF200KB1AD3",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Quality Fund",
-      "nav": 11.0708,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.9267,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154176",
       "isin_growth": "INF200KB1AE1",
       "isin_reinvestment": "INF200KB1AF8",
       "scheme_name": "SBI Quality Fund",
-      "nav": 11.0709,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.9267,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153154",
@@ -18761,32 +18761,32 @@
       "isin_growth": "INF200K01RV6",
       "isin_reinvestment": "-",
       "scheme_name": "SBI TECHNOLOGY OPPORTUNITIES FUND",
-      "nav": 240.5565,
-      "nav_date": "23-Dec-2026"
+      "nav": 236.5068,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119731",
       "isin_growth": "INF200K01RT0",
       "isin_reinvestment": "INF200K01RU8",
       "scheme_name": "SBI TECHNOLOGY OPPORTUNITIES FUND",
-      "nav": 170.8595,
-      "nav_date": "23-Dec-2026"
+      "nav": 167.9831,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "120577",
       "isin_growth": "INF200K01VS4",
       "isin_reinvestment": "-",
       "scheme_name": "SBI TECHNOLOGY OPPORTUNITIES FUND",
-      "nav": 208.2763,
-      "nav_date": "23-Dec-2026"
+      "nav": 204.7647,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "100643",
       "isin_growth": "INF200K01420",
       "isin_reinvestment": "INF200K01438",
       "scheme_name": "SBI TECHNOLOGY OPPORTUNITIES FUND",
-      "nav": 125.421,
-      "nav_date": "23-Dec-2026"
+      "nav": 123.3063,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153076",
@@ -22801,32 +22801,32 @@
       "isin_growth": "INF846K01J46",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 40.86,
-      "nav_date": "23-Dec-2026"
+      "nav": 40.53,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "145109",
       "isin_growth": "INF846K01J53",
       "isin_reinvestment": "INF846K01J61",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 27.41,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.19,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "145112",
       "isin_growth": "INF846K01J79",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 36.52,
-      "nav_date": "23-Dec-2026"
+      "nav": 36.23,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "145111",
       "isin_growth": "INF846K01J87",
       "isin_reinvestment": "INF846K01J95",
       "scheme_name": "Axis Large & Mid Cap Fund",
-      "nav": 21.3,
-      "nav_date": "23-Dec-2026"
+      "nav": 21.13,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152408",
@@ -25785,32 +25785,32 @@
       "isin_growth": "INF846K01X71",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Innovation Fund",
-      "nav": 24.76,
-      "nav_date": "23-Dec-2026"
+      "nav": 24.55,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148632",
       "isin_growth": "INF846K01X89",
       "isin_reinvestment": "INF846K01X97",
       "scheme_name": "Axis Innovation Fund",
-      "nav": 20.73,
-      "nav_date": "23-Dec-2026"
+      "nav": 20.56,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148631",
       "isin_growth": "INF846K01Y05",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Innovation Fund",
-      "nav": 23.01,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.82,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148633",
       "isin_growth": "INF846K01Y13",
       "isin_reinvestment": "INF846K01Y21",
       "scheme_name": "Axis Innovation Fund",
-      "nav": 19.26,
-      "nav_date": "23-Dec-2026"
+      "nav": 19.1,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153083",
@@ -28049,16 +28049,16 @@
       "isin_growth": "INF666M01IP5",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Nifty 1D Rate Liquid ETF",
-      "nav": 112.2793,
-      "nav_date": "24-Dec-2026"
+      "nav": 112.3312,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153045",
       "isin_growth": "INF769K01MY5",
       "isin_reinvestment": "-",
       "scheme_name": "Mirae Asset Nifty 1D Rate Liquid ETF - Growth",
-      "nav": 1119.3804,
-      "nav_date": "24-Dec-2026"
+      "nav": 1119.9173,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151908",
@@ -28066,7 +28066,7 @@
       "isin_reinvestment": "INF769K01KS1",
       "scheme_name": "Mirae Asset Nifty 1D Rate Liquid ETF-IDCW",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151695",
@@ -28089,8 +28089,8 @@
       "isin_growth": "INF680P01422",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Nifty 1D Rate Liquid ETF",
-      "nav": 1137.0279,
-      "nav_date": "24-Dec-2026"
+      "nav": 1137.5459,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "152369",
@@ -28105,8 +28105,8 @@
       "isin_growth": "INF789F1AG68",
       "isin_reinvestment": "-",
       "scheme_name": "UTI Nifty 1D Rate Liquid ETF - Growth",
-      "nav": 1022.9689,
-      "nav_date": "25-Dec-2026"
+      "nav": 1023.2921,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "152368",
@@ -28121,8 +28121,8 @@
       "isin_growth": "INF0R8F01034",
       "isin_reinvestment": "-",
       "scheme_name": "Zerodha CASE Nifty 1D Rate Liquid ETF",
-      "nav": 117.6014,
-      "nav_date": "24-Dec-2026"
+      "nav": 117.6563,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153811",
@@ -28969,8 +28969,8 @@
       "isin_growth": "INF1J2R01114",
       "isin_reinvestment": "-",
       "scheme_name": "ANGEL ONE GOLD ETF",
-      "nav": 11.5385,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.6723,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "113434",
@@ -29073,8 +29073,8 @@
       "isin_growth": "INF1J2R01056",
       "isin_reinvestment": "-",
       "scheme_name": "ANGEL ONE NIFTY 1D RATE LIQUID ETF - GROWTH",
-      "nav": 1092.4318,
-      "nav_date": "24-Dec-2026"
+      "nav": 1092.9514,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154199",
@@ -29297,8 +29297,8 @@
       "isin_growth": "INF1J2R01171",
       "isin_reinvestment": "-",
       "scheme_name": "ANGEL ONE SILVER ETF",
-      "nav": 5.5631,
-      "nav_date": "23-Dec-2026"
+      "nav": 5.6995,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150610",
@@ -29521,128 +29521,128 @@
       "isin_growth": "INF846K01U25",
       "isin_reinvestment": "INF846K01U17",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 14.4266,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.4269,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147889",
       "isin_growth": "INF846K01U09",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.9286,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.9289,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147894",
       "isin_growth": "INF846K01U74",
       "isin_reinvestment": "INF846K01U82",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 11.5742,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.5744,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147891",
       "isin_growth": "INF846K01U90",
       "isin_reinvestment": "INF846K01V08",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.9419,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.9423,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147892",
       "isin_growth": "INF846K01U41",
       "isin_reinvestment": "INF846K01U33",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.9419,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.9422,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147893",
       "isin_growth": "INF846K01U66",
       "isin_reinvestment": "INF846K01U58",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 12.2967,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.2969,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147898",
       "isin_growth": "INF846K01V32",
       "isin_reinvestment": "INF846K01V24",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 14.1033,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.1035,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147890",
       "isin_growth": "INF846K01V16",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.5632,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.5633,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147897",
       "isin_growth": "INF846K01V81",
       "isin_reinvestment": "INF846K01V99",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 12.0998,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.0999,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147888",
       "isin_growth": "INF846K01W07",
       "isin_reinvestment": "INF846K01W15",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.5677,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.5678,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147896",
       "isin_growth": "INF846K01V57",
       "isin_reinvestment": "INF846K01V40",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 15.5623,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.5624,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147905",
       "isin_growth": "INF846K01V73",
       "isin_reinvestment": "INF846K01V65",
       "scheme_name": "Axis Income Plus Arbitrage Omni FOF",
-      "nav": 11.4137,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.4138,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153924",
       "isin_growth": "INF846KA1283",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Income Plus Arbitrage Passive FOF",
-      "nav": 10.7074,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7064,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153925",
       "isin_growth": "INF846KA1309",
       "isin_reinvestment": "INF846KA1325",
       "scheme_name": "Axis Income Plus Arbitrage Passive FOF",
-      "nav": 10.7074,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7064,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153927",
       "isin_growth": "INF846KA1275",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Income Plus Arbitrage Passive FOF",
-      "nav": 10.6703,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6691,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153926",
       "isin_growth": "INF846KA1291",
       "isin_reinvestment": "INF846KA1317",
       "scheme_name": "Axis Income Plus Arbitrage Passive FOF",
-      "nav": 10.6663,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6652,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149847",
@@ -29681,32 +29681,32 @@
       "isin_growth": "INF846KA1366",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Multi-Asset Omni FoF",
-      "nav": 10.8927,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.8658,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153961",
       "isin_growth": "INF846KA1374",
       "isin_reinvestment": "INF846KA1382",
       "scheme_name": "Axis Multi-Asset Omni FoF",
-      "nav": 10.8927,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.8658,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153963",
       "isin_growth": "INF846KA1333",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Multi-Asset Omni FoF",
-      "nav": 10.7636,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7367,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153962",
       "isin_growth": "INF846KA1341",
       "isin_reinvestment": "INF846KA1358",
       "scheme_name": "Axis Multi-Asset Omni FoF",
-      "nav": 10.7636,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7367,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150618",
@@ -31633,16 +31633,16 @@
       "isin_growth": "INF03VN01AN2",
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Diversified Equity Small Cap Active FOF",
-      "nav": 10.322,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.281,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154769",
       "isin_growth": "INF03VN01AO0",
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Diversified Equity Small Cap Active FOF",
-      "nav": 10.303,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.262,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153011",
@@ -39962,7 +39962,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Multi Asset Allocation Fund",
       "nav": 16.688,
-      "nav_date": "23-Dec-2026"
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154850",
@@ -39970,23 +39970,23 @@
       "isin_reinvestment": "INF03VN01BG4",
       "scheme_name": "WhiteOak Capital Multi Asset Allocation Fund",
       "nav": 16.688,
-      "nav_date": "23-Dec-2026"
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "151746",
       "isin_growth": "INF03VN01779",
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Multi Asset Allocation Fund",
-      "nav": 16.002,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.001,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154851",
       "isin_growth": "INF03VN01BH2",
       "isin_reinvestment": "INF03VN01BI0",
       "scheme_name": "WhiteOak Capital Multi Asset Allocation Fund",
-      "nav": 16.002,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.001,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "103062",
@@ -46938,23 +46938,23 @@
       "isin_reinvestment": "INF579M01688",
       "scheme_name": "360 ONE Liquid Fund",
       "nav": 1000.0427,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "125345",
       "isin_growth": "INF579M01621",
       "isin_reinvestment": "-",
       "scheme_name": "360 ONE Liquid Fund",
-      "nav": 2210.697,
-      "nav_date": "24-Dec-2026"
+      "nav": 2211.9978,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "125343",
       "isin_growth": "INF579M01639",
       "isin_reinvestment": "INF579M01696",
       "scheme_name": "360 ONE Liquid Fund",
-      "nav": 1005.3127,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.9041,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "125342",
@@ -46962,23 +46962,23 @@
       "isin_reinvestment": "INF579M01563",
       "scheme_name": "360 ONE Liquid Fund",
       "nav": 1000.0701,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "125259",
       "isin_growth": "INF579M01506",
       "isin_reinvestment": "-",
       "scheme_name": "360 ONE Liquid Fund",
-      "nav": 2193.4529,
-      "nav_date": "24-Dec-2026"
+      "nav": 2194.7218,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "125337",
       "isin_growth": "INF579M01514",
       "isin_reinvestment": "INF579M01571",
       "scheme_name": "360 ONE Liquid Fund",
-      "nav": 1005.2939,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.8756,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154049",
@@ -47210,31 +47210,31 @@
       "isin_reinvestment": "INF846K01DA0",
       "scheme_name": "Axis Liquid Fund",
       "nav": 1000.956,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120389",
       "isin_growth": "INF846K01CX4",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 3217.7316,
-      "nav_date": "24-Dec-2026"
+      "nav": 3219.724,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120391",
       "isin_growth": "INF846K01CY2",
       "isin_reinvestment": "INF846K01CZ9",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1005.9922,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.6151,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120390",
       "isin_growth": "INF846K01DB8",
       "isin_reinvestment": "INF846K01DC6",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1002.4102,
-      "nav_date": "24-Dec-2026"
+      "nav": 1003.0308,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112211",
@@ -47242,31 +47242,31 @@
       "isin_reinvestment": "INF846K01420",
       "scheme_name": "Axis Liquid Fund",
       "nav": 1001.3998,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112210",
       "isin_growth": "INF846K01412",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 3185.8039,
-      "nav_date": "24-Dec-2026"
+      "nav": 3187.7488,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112213",
       "isin_growth": "INF846K01453",
       "isin_reinvestment": "INF846K01461",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1006.5009,
-      "nav_date": "24-Dec-2026"
+      "nav": 1007.1153,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112212",
       "isin_growth": "INF846K01438",
       "isin_reinvestment": "INF846K01446",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1002.4014,
-      "nav_date": "24-Dec-2026"
+      "nav": 1003.0133,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112712",
@@ -47274,31 +47274,31 @@
       "isin_reinvestment": "INF846K01362",
       "scheme_name": "Axis Liquid Fund",
       "nav": 1000.9559,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112713",
       "isin_growth": "INF846K01354",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 2896.0516,
-      "nav_date": "24-Dec-2026"
+      "nav": 2897.7045,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112714",
       "isin_growth": "INF846K01396",
       "isin_reinvestment": "INF846K01404",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1005.5838,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.1619,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "112715",
       "isin_growth": "INF846K01370",
       "isin_reinvestment": "INF846K01388",
       "scheme_name": "Axis Liquid Fund",
-      "nav": 1000.7843,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.3725,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151835",
@@ -47306,39 +47306,39 @@
       "isin_reinvestment": "INF0QA701029",
       "scheme_name": "Bajaj Finserv Liquid Fund",
       "nav": 1034.6939,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151838",
       "isin_growth": "INF0QA701078",
       "isin_reinvestment": "INF0QA701045",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1036.5854,
-      "nav_date": "24-Dec-2026"
+      "nav": 1037.2034,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151833",
       "isin_growth": "INF0QA701011",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1262.104,
-      "nav_date": "24-Dec-2026"
+      "nav": 1262.8564,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151836",
       "isin_growth": "INF0QA701086",
       "isin_reinvestment": "INF0QA701052",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1036.364,
-      "nav_date": "24-Dec-2026"
+      "nav": 1036.9817,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151834",
       "isin_growth": "INF0QA701060",
       "isin_reinvestment": "INF0QA701037",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1035.0203,
-      "nav_date": "24-Dec-2026"
+      "nav": 1035.6374,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151839",
@@ -47346,39 +47346,39 @@
       "isin_reinvestment": "INF0QA701136",
       "scheme_name": "Bajaj Finserv Liquid Fund",
       "nav": 1033.8241,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151841",
       "isin_growth": "INF0QA701151",
       "isin_reinvestment": "INF0QA701110",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1035.6614,
-      "nav_date": "24-Dec-2026"
+      "nav": 1036.2616,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151837",
       "isin_growth": "INF0QA701094",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1254.2721,
-      "nav_date": "24-Dec-2026"
+      "nav": 1254.9991,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151842",
       "isin_growth": "INF0QA701169",
       "isin_reinvestment": "INF0QA701128",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1035.4408,
-      "nav_date": "24-Dec-2026"
+      "nav": 1036.0409,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151840",
       "isin_growth": "INF0QA701144",
       "isin_reinvestment": "INF0QA701102",
       "scheme_name": "Bajaj Finserv Liquid Fund",
-      "nav": 1034.1488,
-      "nav_date": "24-Dec-2026"
+      "nav": 1034.7484,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119414",
@@ -47498,39 +47498,39 @@
       "isin_reinvestment": "INF760K01FS0",
       "scheme_name": "Canara Robeco Liquid Fund",
       "nav": 1005.5,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118305",
       "isin_growth": "INF760K01FU6",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 3464.626,
-      "nav_date": "24-Dec-2026"
+      "nav": 3466.717,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118304",
       "isin_growth": "INF760K01FT8",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 2306.0187,
-      "nav_date": "24-Dec-2026"
+      "nav": 2249.8557,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118306",
       "isin_growth": "INF760K01FV4",
       "isin_reinvestment": "INF760K01FW2",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 1005.4893,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.0962,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118308",
       "isin_growth": "INF760K01FY8",
       "isin_reinvestment": "INF760K01FX0",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 1000.2753,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.8791,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "109349",
@@ -47538,39 +47538,39 @@
       "isin_reinvestment": "INF760K01CU3",
       "scheme_name": "Canara Robeco Liquid Fund",
       "nav": 1005.5,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "109353",
       "isin_growth": "INF760K01CW9",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 3440.6308,
-      "nav_date": "24-Dec-2026"
+      "nav": 3442.684,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "109351",
       "isin_growth": "INF760K01CX7",
       "isin_reinvestment": "INF760K01CY5",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 1005.2431,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.843,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "109350",
       "isin_growth": "INF760K01BZ4",
       "isin_reinvestment": "INF760K01CZ2",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 1000.2731,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.87,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139235",
       "isin_growth": "INF760K01IC8",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Liquid Fund",
-      "nav": 1891.025,
-      "nav_date": "24-Dec-2026"
+      "nav": 1892.1712,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154784",
@@ -47578,23 +47578,23 @@
       "isin_reinvestment": "INF30CN01046",
       "scheme_name": "Carnelian Liquid Fund",
       "nav": 1000.0,
-      "nav_date": "25-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154782",
       "isin_growth": "INF30CN01038",
       "isin_reinvestment": "-",
       "scheme_name": "Carnelian Liquid Fund",
-      "nav": 1010.2384,
-      "nav_date": "25-Dec-2026"
+      "nav": 1010.55,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154783",
       "isin_growth": "-",
       "isin_reinvestment": "INF30CN01053",
       "scheme_name": "Carnelian Liquid Fund",
-      "nav": 1000.3007,
-      "nav_date": "25-Dec-2026"
+      "nav": 1000.6099,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154781",
@@ -47602,23 +47602,23 @@
       "isin_reinvestment": "INF30CN01079",
       "scheme_name": "Carnelian Liquid Fund",
       "nav": 1000.0,
-      "nav_date": "25-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154780",
       "isin_growth": "INF30CN01061",
       "isin_reinvestment": "-",
       "scheme_name": "Carnelian Liquid Fund",
-      "nav": 1010.1209,
-      "nav_date": "25-Dec-2026"
+      "nav": 1010.4312,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119125",
       "isin_growth": "INF740K01QL4",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Liquid Fund",
-      "nav": 4135.8205,
-      "nav_date": "24-Dec-2026"
+      "nav": 4138.3937,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119124",
@@ -47626,31 +47626,31 @@
       "isin_reinvestment": "INF740KA1OB6",
       "scheme_name": "DSP Liquid Fund",
       "nav": 1001.4663,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119123",
       "isin_growth": "INF740KA1OC4",
       "isin_reinvestment": "INF740KA1OD2",
       "scheme_name": "DSP Liquid Fund",
-      "nav": 1001.4509,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.0739,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103347",
       "isin_growth": "INF740K01FK9",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Liquid Fund",
-      "nav": 4083.3333,
-      "nav_date": "24-Dec-2026"
+      "nav": 4085.8429,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103348",
       "isin_growth": "INF740K01FM5",
       "isin_reinvestment": "INF740K01FL7",
       "scheme_name": "DSP Liquid Fund",
-      "nav": 1001.4509,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.0664,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "103349",
@@ -47658,15 +47658,15 @@
       "isin_reinvestment": "INF740KA1OE0",
       "scheme_name": "DSP Liquid Fund",
       "nav": 1001.4663,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119135",
       "isin_growth": "INF666M01451",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 2803.6064,
-      "nav_date": "24-Dec-2026"
+      "nav": 2805.3347,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119136",
@@ -47674,39 +47674,39 @@
       "isin_reinvestment": "INF666M01469",
       "scheme_name": "Groww Liquid Fund",
       "nav": 1002.0907,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115991",
       "isin_growth": "INF666M01014",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 2765.5724,
-      "nav_date": "24-Dec-2026"
+      "nav": 2767.2541,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119138",
       "isin_growth": "INF666M01501",
       "isin_reinvestment": "INF666M01485",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1004.3515,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.9707,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119139",
       "isin_growth": "INF666M01519",
       "isin_reinvestment": "INF666M01493",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1033.8084,
-      "nav_date": "24-Dec-2026"
+      "nav": 1034.4457,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119137",
       "isin_growth": "INF666M01527",
       "isin_reinvestment": "INF666M01477",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1002.1396,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.7574,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115992",
@@ -47714,39 +47714,39 @@
       "isin_reinvestment": "INF666M01022",
       "scheme_name": "Groww Liquid Fund",
       "nav": 1002.0894,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115995",
       "isin_growth": "INF666M01071",
       "isin_reinvestment": "INF666M01055",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1005.9772,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.589,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115993",
       "isin_growth": "INF666M01089",
       "isin_reinvestment": "INF666M01030",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1002.1306,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.74,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "115994",
       "isin_growth": "INF666M01063",
       "isin_reinvestment": "INF666M01048",
       "scheme_name": "Groww Liquid Fund",
-      "nav": 1004.3115,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.9222,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120038",
       "isin_growth": "INF336L01CC8",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 2880.0229,
-      "nav_date": "24-Dec-2026"
+      "nav": 2881.8187,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120037",
@@ -47754,31 +47754,31 @@
       "isin_reinvestment": "INF336L01CB0",
       "scheme_name": "HSBC Liquid Fund",
       "nav": 1001.576,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120039",
       "isin_growth": "INF336L01BZ1",
       "isin_reinvestment": "INF336L01CA2",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 1043.3528,
-      "nav_date": "24-Dec-2026"
+      "nav": 1044.0033,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120040",
       "isin_growth": "INF336L01LK2",
       "isin_reinvestment": "INF336L01CD6",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 1195.4703,
-      "nav_date": "24-Dec-2026"
+      "nav": 1196.2157,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118907",
       "isin_growth": "INF336L01BL1",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 4111.2689,
-      "nav_date": "24-Dec-2026"
+      "nav": 4113.8005,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118906",
@@ -47786,7 +47786,7 @@
       "isin_reinvestment": "INF336L01BK3",
       "scheme_name": "HSBC Liquid Fund",
       "nav": 1019.3,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118909",
@@ -47794,7 +47794,7 @@
       "isin_reinvestment": "INF336L01BS6",
       "scheme_name": "HSBC Liquid Fund",
       "nav": 1562.8262,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118901",
@@ -47802,39 +47802,39 @@
       "isin_reinvestment": "INF336L01BM9",
       "scheme_name": "HSBC Liquid Fund",
       "nav": 1001.3789,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118902",
       "isin_growth": "INF336L01BN7",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 2849.4986,
-      "nav_date": "24-Dec-2026"
+      "nav": 2851.2533,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118903",
       "isin_growth": "INF336L01BP2",
       "isin_reinvestment": "INF336L01BO5",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 1007.5054,
-      "nav_date": "24-Dec-2026"
+      "nav": 1008.1258,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118904",
       "isin_growth": "INF336L01LJ4",
       "isin_reinvestment": "INF336L01BQ0",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 1107.7525,
-      "nav_date": "24-Dec-2026"
+      "nav": 1108.4346,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118908",
       "isin_growth": "-",
       "isin_reinvestment": "INF336L01BR8",
       "scheme_name": "HSBC Liquid Fund",
-      "nav": 1001.5636,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.1804,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "104484",
@@ -47953,24 +47953,24 @@
       "isin_growth": "INF22M001010",
       "isin_reinvestment": "-",
       "scheme_name": "JioBlackRock Liquid Fund",
-      "nav": 1096.766,
-      "nav_date": "24-Dec-2026"
+      "nav": 1097.4284,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154117",
       "isin_growth": "INF22M001127",
       "isin_reinvestment": "INF22M001135",
       "scheme_name": "JioBlackRock Liquid Fund",
-      "nav": 1001.3488,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.9536,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154645",
       "isin_growth": "INF22M001267",
       "isin_reinvestment": "-",
       "scheme_name": "JioBlackRock Liquid Fund",
-      "nav": 1021.4963,
-      "nav_date": "24-Dec-2026"
+      "nav": 1022.1023,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120410",
@@ -47986,39 +47986,39 @@
       "isin_reinvestment": "INF192K01CH6",
       "scheme_name": "JM Liquid Fund",
       "nav": 10.4302,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120406",
       "isin_growth": "INF192K01CM6",
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
-      "nav": 78.8636,
-      "nav_date": "24-Dec-2026"
+      "nav": 78.911,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120408",
       "isin_growth": "INF192K01CK0",
       "isin_reinvestment": "INF192K01CL8",
       "scheme_name": "JM Liquid Fund",
-      "nav": 44.7741,
-      "nav_date": "24-Dec-2026"
+      "nav": 44.801,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120407",
       "isin_growth": "INF192K01CI4",
       "isin_reinvestment": "INF192K01CJ2",
       "scheme_name": "JM Liquid Fund",
-      "nav": 11.0089,
-      "nav_date": "24-Dec-2026"
+      "nav": 11.0155,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101549",
       "isin_growth": "INF192K01890",
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
-      "nav": 24.9485,
-      "nav_date": "24-Dec-2026"
+      "nav": 24.9633,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "101078",
@@ -48026,39 +48026,39 @@
       "isin_reinvestment": "INF192K01833",
       "scheme_name": "JM Liquid Fund",
       "nav": 10.4302,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100244",
       "isin_growth": "INF192K01866",
       "isin_reinvestment": "INF192K01874",
       "scheme_name": "JM Liquid Fund",
-      "nav": 44.1005,
-      "nav_date": "24-Dec-2026"
+      "nav": 44.1266,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100247",
       "isin_growth": "INF192K01981",
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
-      "nav": 44.7988,
-      "nav_date": "24-Dec-2026"
+      "nav": 44.8254,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100233",
       "isin_growth": "INF192K01841",
       "isin_reinvestment": "INF192K01858",
       "scheme_name": "JM Liquid Fund",
-      "nav": 11.0063,
-      "nav_date": "24-Dec-2026"
+      "nav": 11.0129,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100234",
       "isin_growth": "INF192K01882",
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
-      "nav": 77.9146,
-      "nav_date": "24-Dec-2026"
+      "nav": 77.9609,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148414",
@@ -48066,7 +48066,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
       "nav": 41.4437,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148413",
@@ -48074,7 +48074,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "JM Liquid Fund",
       "nav": 41.4437,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148415",
@@ -48121,8 +48121,8 @@
       "isin_growth": "INF174KA1E09",
       "isin_reinvestment": "INF174KA1D83",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 1023.4843,
-      "nav_date": "24-Dec-2026"
+      "nav": 1024.1338,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119764",
@@ -48130,55 +48130,55 @@
       "isin_reinvestment": "INF174K01NH1",
       "scheme_name": "Kotak Liquid Fund",
       "nav": 1222.81,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "119766",
       "isin_growth": "INF174K01NE8",
       "isin_reinvestment": "-",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 5840.63,
-      "nav_date": "24-Dec-2026"
+      "nav": 5844.3361,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153585",
       "isin_growth": "INF174KA1WL3",
       "isin_reinvestment": "INF174KA1WJ7",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 1013.8863,
-      "nav_date": "24-Dec-2026"
+      "nav": 1014.5296,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100833",
       "isin_growth": "-",
       "isin_reinvestment": "INF174K01NL3",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 1286.8394,
-      "nav_date": "24-Dec-2026"
+      "nav": 1287.638,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "100835",
       "isin_growth": "INF174K01NI9",
       "isin_reinvestment": "-",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 5774.3526,
-      "nav_date": "24-Dec-2026"
+      "nav": 5777.936,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153586",
       "isin_growth": "INF174KA1WK5",
       "isin_reinvestment": "INF174KA1WM1",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 1044.2844,
-      "nav_date": "24-Dec-2026"
+      "nav": 1044.9324,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154605",
       "isin_growth": "INF174KA1D91",
       "isin_reinvestment": "INF174KA1E17",
       "scheme_name": "Kotak Liquid Fund",
-      "nav": 1018.5561,
-      "nav_date": "24-Dec-2026"
+      "nav": 1019.1882,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139535",
@@ -48250,31 +48250,31 @@
       "isin_reinvestment": "INF769K01CO7",
       "scheme_name": "Mirae Asset Liquid Fund",
       "nav": 1075.8332,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118859",
       "isin_growth": "INF769K01CM1",
       "isin_reinvestment": "-",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 3051.6651,
-      "nav_date": "24-Dec-2026"
+      "nav": 3053.5965,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118860",
       "isin_growth": "INF769K01CN9",
       "isin_reinvestment": "INF769K01CQ2",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 1134.6543,
-      "nav_date": "24-Dec-2026"
+      "nav": 1135.3744,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "118862",
       "isin_growth": "INF769K01PD2",
       "isin_reinvestment": "INF769K01CP4",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 1216.3145,
-      "nav_date": "24-Dec-2026"
+      "nav": 1217.0843,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "111647",
@@ -48282,55 +48282,55 @@
       "isin_reinvestment": "INF769K01804",
       "scheme_name": "Mirae Asset Liquid Fund",
       "nav": 1066.4347,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "111646",
       "isin_growth": "INF769K01788",
       "isin_reinvestment": "-",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 2995.2047,
-      "nav_date": "24-Dec-2026"
+      "nav": 2997.0758,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "111645",
       "isin_growth": "INF769K01838",
       "isin_reinvestment": "INF769K01820",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 1152.3028,
-      "nav_date": "24-Dec-2026"
+      "nav": 1153.0289,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "111644",
       "isin_growth": "INF769K01PC4",
       "isin_reinvestment": "INF769K01812",
       "scheme_name": "Mirae Asset Liquid Fund",
-      "nav": 1152.6474,
-      "nav_date": "24-Dec-2026"
+      "nav": 1153.3674,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153035",
       "isin_growth": "INF680P01430",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
-      "nav": 1141.1992,
-      "nav_date": "24-Dec-2026"
+      "nav": 1141.8709,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153036",
       "isin_growth": "INF680P01448",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
-      "nav": 1137.861,
-      "nav_date": "24-Dec-2026"
+      "nav": 1138.5187,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153282",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
-      "nav": 1113.0491,
-      "nav_date": "24-Dec-2026"
+      "nav": 1113.7468,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153283",
@@ -48338,15 +48338,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153280",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
-      "nav": 1125.8631,
-      "nav_date": "24-Dec-2026"
+      "nav": 1126.5243,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153281",
@@ -48354,15 +48354,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Liquid Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "134427",
       "isin_growth": "INF789F1AE45",
       "isin_reinvestment": "INF789F1AE52",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 208.5475,
-      "nav_date": "25-Dec-2026"
+      "nav": 208.6347,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120558",
@@ -48370,159 +48370,159 @@
       "isin_reinvestment": "INF789F1AD38",
       "scheme_name": "UTI - Liquid Fund",
       "nav": 106.5304,
-      "nav_date": "25-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "141768",
       "isin_growth": "INF789F1AE60",
       "isin_reinvestment": "INF789F1AE78",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 171.7691,
-      "nav_date": "25-Dec-2026"
+      "nav": 171.8409,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140913",
       "isin_growth": "INF789F1AD87",
       "isin_reinvestment": "INF789F1AD95",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 116.0564,
-      "nav_date": "25-Dec-2026"
+      "nav": 116.1049,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120304",
       "isin_growth": "INF789F1AD46",
       "isin_reinvestment": "-",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 474.2008,
-      "nav_date": "25-Dec-2026"
+      "nav": 474.3992,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140504",
       "isin_growth": "INF789F1AE29",
       "isin_reinvestment": "INF789F1AE37",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 162.9028,
-      "nav_date": "25-Dec-2026"
+      "nav": 162.971,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120794",
       "isin_growth": "INF789F1AD53",
       "isin_reinvestment": "INF789F1AD61",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 104.9113,
-      "nav_date": "25-Dec-2026"
+      "nav": 104.9552,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140024",
       "isin_growth": "INF789F1AE03",
       "isin_reinvestment": "INF789F1AE11",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 196.9588,
-      "nav_date": "25-Dec-2026"
+      "nav": 197.0412,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "120777",
       "isin_growth": "INF789F1AH75",
       "isin_reinvestment": "INF789F1AD79",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 107.3228,
-      "nav_date": "25-Dec-2026"
+      "nav": 107.3677,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102008",
       "isin_growth": "INF789F1AG27",
       "isin_reinvestment": "INF789F1AG35",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 106.8629,
-      "nav_date": "25-Dec-2026"
+      "nav": 106.9071,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102009",
       "isin_growth": "INF789F1AF44",
       "isin_reinvestment": "-",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 425.8327,
-      "nav_date": "25-Dec-2026"
+      "nav": 426.0087,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102007",
       "isin_growth": "INF789F1AE86",
       "isin_reinvestment": "INF789F1AE94",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 115.3821,
-      "nav_date": "25-Dec-2026"
+      "nav": 115.4297,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "133973",
       "isin_growth": "INF789F1AD12",
       "isin_reinvestment": "INF789F1AD20",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 206.9194,
-      "nav_date": "25-Dec-2026"
+      "nav": 207.0049,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102010",
       "isin_growth": "-",
       "isin_reinvestment": "INF789F1AF77",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 123.5271,
-      "nav_date": "25-Dec-2026"
+      "nav": 123.5782,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "140517",
       "isin_growth": "INF789F1AF02",
       "isin_reinvestment": "INF789F1AF10",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 170.5385,
-      "nav_date": "25-Dec-2026"
+      "nav": 170.609,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139838",
       "isin_growth": "INF789F1AF28",
       "isin_reinvestment": "INF789F1AF36",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 115.9669,
-      "nav_date": "25-Dec-2026"
+      "nav": 116.0148,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102012",
       "isin_growth": "INF789F1AF85",
       "isin_reinvestment": "-",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 469.2681,
-      "nav_date": "25-Dec-2026"
+      "nav": 469.462,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "144475",
       "isin_growth": "INF789F1AF51",
       "isin_reinvestment": "INF789F1AF69",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 144.1904,
-      "nav_date": "25-Dec-2026"
+      "nav": 144.2505,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102011",
       "isin_growth": "INF789F1AF93",
       "isin_reinvestment": "INF789F1AG01",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 109.5967,
-      "nav_date": "25-Dec-2026"
+      "nav": 109.642,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "135721",
       "isin_growth": "INF789F1AG43",
       "isin_reinvestment": "INF789F1AG50",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 195.3779,
-      "nav_date": "25-Dec-2026"
+      "nav": 195.4587,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "102013",
       "isin_growth": "INF789F1AH83",
       "isin_reinvestment": "INF789F1AG19",
       "scheme_name": "UTI - Liquid Fund",
-      "nav": 105.4052,
-      "nav_date": "25-Dec-2026"
+      "nav": 105.4488,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145969",
@@ -48530,39 +48530,39 @@
       "isin_reinvestment": "INF03VN01019",
       "scheme_name": "WhiteOak Capital Liquid Fund",
       "nav": 1001.9025,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145966",
       "isin_growth": "INF03VN01027",
       "isin_reinvestment": "INF03VN01035",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1003.2824,
-      "nav_date": "24-Dec-2026"
+      "nav": 1003.8977,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145971",
       "isin_growth": "INF03VN01043",
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1547.1186,
-      "nav_date": "24-Dec-2026"
+      "nav": 1548.0689,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145967",
       "isin_growth": "INF03VN01050",
       "isin_reinvestment": "INF03VN01068",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1003.7385,
-      "nav_date": "24-Dec-2026"
+      "nav": 1004.3551,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145970",
       "isin_growth": "INF03VN01076",
       "isin_reinvestment": "INF03VN01084",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1002.2621,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.8777,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145963",
@@ -48570,39 +48570,39 @@
       "isin_reinvestment": "INF03VN01092",
       "scheme_name": "WhiteOak Capital Liquid Fund",
       "nav": 1001.9023,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145965",
       "isin_growth": "INF03VN01100",
       "isin_reinvestment": "INF03VN01118",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1004.4098,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.0202,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145968",
       "isin_growth": "INF03VN01126",
       "isin_reinvestment": "-",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1535.5832,
-      "nav_date": "24-Dec-2026"
+      "nav": 1536.5162,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145972",
       "isin_growth": "INF03VN01134",
       "isin_reinvestment": "INF03VN01142",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1003.3217,
-      "nav_date": "24-Dec-2026"
+      "nav": 1003.9312,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "145964",
       "isin_growth": "INF03VN01159",
       "isin_reinvestment": "INF03VN01167",
       "scheme_name": "WhiteOak Capital Liquid Fund",
-      "nav": 1002.2068,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.8155,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "150484",
@@ -51729,32 +51729,32 @@
       "isin_growth": "INF579M01BG4",
       "isin_reinvestment": "-",
       "scheme_name": "360 ONE Overnight Fund",
-      "nav": 1080.2976,
-      "nav_date": "24-Dec-2026"
+      "nav": 1080.8291,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153700",
       "isin_growth": "INF579M01BD1",
       "isin_reinvestment": "-",
       "scheme_name": "360 ONE Overnight Fund",
-      "nav": 1079.0365,
-      "nav_date": "24-Dec-2026"
+      "nav": 1079.5602,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153702",
       "isin_growth": "INF579M01BE9",
       "isin_reinvestment": "INF579M01BF6",
       "scheme_name": "360 ONE Overnight Fund",
-      "nav": 1079.0365,
-      "nav_date": "24-Dec-2026"
+      "nav": 1079.5602,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153701",
       "isin_growth": "INF579M01BH2",
       "isin_reinvestment": "INF579M01BI0",
       "scheme_name": "360 ONE Overnight Fund",
-      "nav": 1080.2976,
-      "nav_date": "24-Dec-2026"
+      "nav": 1080.8291,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146679",
@@ -51762,31 +51762,31 @@
       "isin_reinvestment": "INF846K01N99",
       "scheme_name": "Axis Overnight Fund",
       "nav": 1000.5073,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146675",
       "isin_growth": "INF846K01N65",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1481.7925,
-      "nav_date": "24-Dec-2026"
+      "nav": 1482.5332,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146677",
       "isin_growth": "INF846K01N73",
       "isin_reinvestment": "INF846K01N81",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1005.5187,
-      "nav_date": "24-Dec-2026"
+      "nav": 1006.0213,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146676",
       "isin_growth": "INF846K01N40",
       "isin_reinvestment": "INF846K01N57",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1001.1978,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.6983,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146682",
@@ -51794,47 +51794,47 @@
       "isin_reinvestment": "INF846K01O56",
       "scheme_name": "Axis Overnight Fund",
       "nav": 1000.5032,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146678",
       "isin_growth": "INF846K01O23",
       "isin_reinvestment": "-",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1475.9198,
-      "nav_date": "24-Dec-2026"
+      "nav": 1476.6533,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146681",
       "isin_growth": "INF846K01O31",
       "isin_reinvestment": "INF846K01O49",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1005.4853,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.985,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146680",
       "isin_growth": "INF846K01O07",
       "isin_reinvestment": "INF846K01O15",
       "scheme_name": "Axis Overnight Fund",
-      "nav": 1001.1651,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.6626,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153437",
       "isin_growth": "INF0QA701AE3",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1091.9828,
-      "nav_date": "24-Dec-2026"
+      "nav": 1092.5,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153438",
       "isin_growth": "INF0QA701AF0",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1097.9571,
-      "nav_date": "24-Dec-2026"
+      "nav": 1098.4932,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151843",
@@ -51842,39 +51842,39 @@
       "isin_reinvestment": "INF0QA701185",
       "scheme_name": "Bajaj Finserv Overnight Fund",
       "nav": 1033.1412,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151850",
       "isin_growth": "INF0QA701235",
       "isin_reinvestment": "INF0QA701201",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1034.8851,
-      "nav_date": "24-Dec-2026"
+      "nav": 1035.3899,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151849",
       "isin_growth": "INF0QA701177",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1228.6323,
-      "nav_date": "24-Dec-2026"
+      "nav": 1229.2322,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151845",
       "isin_growth": "INF0QA701243",
       "isin_reinvestment": "INF0QA701219",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1034.7206,
-      "nav_date": "24-Dec-2026"
+      "nav": 1035.2272,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151844",
       "isin_growth": "INF0QA701227",
       "isin_reinvestment": "INF0QA701193",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1033.6628,
-      "nav_date": "24-Dec-2026"
+      "nav": 1034.1674,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151852",
@@ -51882,39 +51882,39 @@
       "isin_reinvestment": "INF0QA701292",
       "scheme_name": "Bajaj Finserv Overnight Fund",
       "nav": 1032.8859,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151847",
       "isin_growth": "INF0QA701318",
       "isin_reinvestment": "INF0QA701276",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1034.6223,
-      "nav_date": "24-Dec-2026"
+      "nav": 1035.1234,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151851",
       "isin_growth": "INF0QA701250",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1226.5006,
-      "nav_date": "24-Dec-2026"
+      "nav": 1227.0943,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151848",
       "isin_growth": "INF0QA701326",
       "isin_reinvestment": "INF0QA701284",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1034.4558,
-      "nav_date": "24-Dec-2026"
+      "nav": 1034.9575,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151846",
       "isin_growth": "INF0QA701300",
       "isin_reinvestment": "INF0QA701268",
       "scheme_name": "Bajaj Finserv Overnight Fund",
-      "nav": 1033.4108,
-      "nav_date": "24-Dec-2026"
+      "nav": 1033.9131,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147197",
@@ -52002,15 +52002,15 @@
       "isin_reinvestment": "INF760K01JN3",
       "scheme_name": "Canara Robeco Overnight Fund",
       "nav": 1001.0012,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147531",
       "isin_growth": "INF760K01JM5",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Overnight Fund",
-      "nav": 1445.2218,
-      "nav_date": "24-Dec-2026"
+      "nav": 1445.9167,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147533",
@@ -52018,15 +52018,15 @@
       "isin_reinvestment": "INF760K01JP8",
       "scheme_name": "Canara Robeco Overnight Fund",
       "nav": 1001.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147534",
       "isin_growth": "INF760K01JO1",
       "isin_reinvestment": "-",
       "scheme_name": "Canara Robeco Overnight Fund",
-      "nav": 1443.4065,
-      "nav_date": "24-Dec-2026"
+      "nav": 1444.0978,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154416",
@@ -52074,87 +52074,87 @@
       "isin_reinvestment": "INF666M01GM6",
       "scheme_name": "Groww Overnight Fund",
       "nav": 1001.5814,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147452",
       "isin_growth": "INF666M01GP9",
       "isin_reinvestment": "INF666M01GQ7",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1217.3764,
-      "nav_date": "24-Dec-2026"
+      "nav": 1217.9671,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147450",
       "isin_growth": "INF666M01GL8",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1440.8692,
-      "nav_date": "24-Dec-2026"
+      "nav": 1441.5685,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147453",
       "isin_growth": "INF666M01GR5",
       "isin_reinvestment": "INF666M01GS3",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1005.013,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.5003,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147451",
       "isin_growth": "INF666M01GN4",
       "isin_reinvestment": "INF666M01GO2",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1002.1887,
-      "nav_date": "24-Dec-2026"
+      "nav": 1002.6415,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147455",
       "isin_growth": "-",
       "isin_reinvestment": "INF666M01GU9",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1001.0545,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.0546,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147457",
       "isin_growth": "INF666M01GX3",
       "isin_reinvestment": "INF666M01GY1",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1003.028,
-      "nav_date": "24-Dec-2026"
+      "nav": 1003.5045,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147454",
       "isin_growth": "INF666M01GT1",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1430.6367,
-      "nav_date": "24-Dec-2026"
+      "nav": 1431.3176,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147459",
       "isin_growth": "INF666M01GZ8",
       "isin_reinvestment": "INF666M01HA9",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1004.9343,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.4123,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147456",
       "isin_growth": "INF666M01GV7",
       "isin_reinvestment": "INF666M01GW5",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1001.4798,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.9583,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149394",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1337.7345,
-      "nav_date": "24-Dec-2026"
+      "nav": 1338.5031,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149393",
@@ -52169,8 +52169,8 @@
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "Groww Overnight Fund",
-      "nav": 1322.5099,
-      "nav_date": "24-Dec-2026"
+      "nav": 1323.1542,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149395",
@@ -52178,7 +52178,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "Groww Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "152151",
@@ -52218,31 +52218,31 @@
       "isin_reinvestment": "INF336L01OG4",
       "scheme_name": "HSBC Overnight Fund",
       "nav": 1000.0149,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147287",
       "isin_growth": "INF336L01OF6",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1464.5463,
-      "nav_date": "24-Dec-2026"
+      "nav": 1465.2741,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147300",
       "isin_growth": "INF336L01OK6",
       "isin_reinvestment": "INF336L01OI0",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1004.6198,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.1191,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147296",
       "isin_growth": "INF336L01OJ8",
       "isin_reinvestment": "INF336L01OH2",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1000.3347,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.8317,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147289",
@@ -52250,31 +52250,31 @@
       "isin_reinvestment": "INF336L01OM2",
       "scheme_name": "HSBC Overnight Fund",
       "nav": 1000.0149,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147290",
       "isin_growth": "INF336L01OL4",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1451.508,
-      "nav_date": "24-Dec-2026"
+      "nav": 1452.2209,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147301",
       "isin_growth": "INF336L01OQ3",
       "isin_reinvestment": "INF336L01OO8",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1004.563,
-      "nav_date": "24-Dec-2026"
+      "nav": 1005.0564,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147288",
       "isin_growth": "INF336L01OP5",
       "isin_reinvestment": "INF336L01ON0",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1000.3547,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.846,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "150501",
@@ -52282,15 +52282,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "150499",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1299.7733,
-      "nav_date": "24-Dec-2026"
+      "nav": 1300.4192,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "150500",
@@ -52298,15 +52298,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "150502",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "HSBC Overnight Fund",
-      "nav": 1299.7931,
-      "nav_date": "24-Dec-2026"
+      "nav": 1300.439,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147884",
@@ -52377,24 +52377,24 @@
       "isin_growth": "INF22M001036",
       "isin_reinvestment": "-",
       "scheme_name": "JioBlackRock Overnight Fund",
-      "nav": 1080.7852,
-      "nav_date": "24-Dec-2026"
+      "nav": 1081.32,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154640",
       "isin_growth": "INF22M001317",
       "isin_reinvestment": "-",
       "scheme_name": "JioBlackRock Overnight Fund",
-      "nav": 1018.0628,
-      "nav_date": "24-Dec-2026"
+      "nav": 1018.5596,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154070",
       "isin_growth": "-",
       "isin_reinvestment": "-",
       "scheme_name": "JioBlackRock Overnight Fund",
-      "nav": 1056.8449,
-      "nav_date": "24-Dec-2026"
+      "nav": 1057.3679,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147838",
@@ -52402,15 +52402,15 @@
       "isin_reinvestment": "INF192K01LY2",
       "scheme_name": "JM Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147835",
       "isin_growth": "INF192K01LZ9",
       "isin_reinvestment": "INF192K01MA0",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1000.3139,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.7929,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147839",
@@ -52418,39 +52418,39 @@
       "isin_reinvestment": "INF192K01LU0",
       "scheme_name": "JM Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147836",
       "isin_growth": "INF192K01LX4",
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1409.9484,
-      "nav_date": "24-Dec-2026"
+      "nav": 1410.6157,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147834",
       "isin_growth": "INF192K01LV8",
       "isin_reinvestment": "INF192K01LW6",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1000.3171,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.7909,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147837",
       "isin_growth": "INF192K01MB8",
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1416.9097,
-      "nav_date": "24-Dec-2026"
+      "nav": 1417.5884,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149828",
       "isin_growth": "INF192K01MJ1",
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1422.5916,
-      "nav_date": "24-Dec-2026"
+      "nav": 1423.2731,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149827",
@@ -52458,15 +52458,15 @@
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
       "nav": 1073.9936,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149829",
       "isin_growth": "INF192K01MI3",
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
-      "nav": 1416.9323,
-      "nav_date": "24-Dec-2026"
+      "nav": 1417.611,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149826",
@@ -52474,7 +52474,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "JM Overnight Fund",
       "nav": 1073.9936,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154736",
@@ -52498,31 +52498,31 @@
       "isin_reinvestment": "INF769K01FJ0",
       "scheme_name": "Mirae Asset Overnight Fund",
       "nav": 1000.0243,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147736",
       "isin_growth": "INF769K01FG6",
       "isin_reinvestment": "-",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1435.3528,
-      "nav_date": "24-Dec-2026"
+      "nav": 1436.0597,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147738",
       "isin_growth": "INF769K01FF8",
       "isin_reinvestment": "INF769K01FI2",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.5069,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147740",
       "isin_growth": "-",
       "isin_reinvestment": "INF769K01FK8",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1000.1893,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.6834,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147743",
@@ -52530,31 +52530,31 @@
       "isin_reinvestment": "INF769K01FL6",
       "scheme_name": "Mirae Asset Overnight Fund",
       "nav": 1000.0066,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147739",
       "isin_growth": "INF769K01FE1",
       "isin_reinvestment": "-",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1426.0338,
-      "nav_date": "24-Dec-2026"
+      "nav": 1426.7231,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147742",
       "isin_growth": "INF769K01FD3",
       "isin_reinvestment": "INF769K01FH4",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.4924,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "147741",
       "isin_growth": "-",
       "isin_reinvestment": "INF769K01FM4",
       "scheme_name": "Mirae Asset Overnight Fund",
-      "nav": 1000.1933,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.6776,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154705",
@@ -52642,47 +52642,47 @@
       "isin_reinvestment": "INF680P01513",
       "scheme_name": "Shriram Overnight Fund",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154394",
       "isin_growth": "INF680P01497",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Overnight Fund",
-      "nav": 1292.2514,
-      "nav_date": "24-Dec-2026"
+      "nav": 1292.8765,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154396",
       "isin_growth": "INF680P01612",
       "isin_reinvestment": "INF680P01638",
       "scheme_name": "Shriram Overnight Fund",
-      "nav": 1001.4717,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.9563,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154398",
       "isin_growth": "-",
       "isin_reinvestment": "INF680P01521",
       "scheme_name": "Shriram Overnight Fund",
-      "nav": 1000.0154,
-      "nav_date": "24-Dec-2026"
+      "nav": 1000.0157,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154399",
       "isin_growth": "INF680P01505",
       "isin_reinvestment": "-",
       "scheme_name": "Shriram Overnight Fund",
-      "nav": 1287.8081,
-      "nav_date": "24-Dec-2026"
+      "nav": 1288.4249,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154402",
       "isin_growth": "INF680P01620",
       "isin_reinvestment": "INF680P01646",
       "scheme_name": "Shriram Overnight Fund",
-      "nav": 1001.4538,
-      "nav_date": "24-Dec-2026"
+      "nav": 1001.9333,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146964",
@@ -52705,16 +52705,16 @@
       "isin_growth": "INF903JA1HG5",
       "isin_reinvestment": "-",
       "scheme_name": "Sundaram Overnight Fund",
-      "nav": 1486.4256,
-      "nav_date": "24-Dec-2026"
+      "nav": 1487.1605,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146962",
       "isin_growth": "INF903JA1HH3",
       "isin_reinvestment": "INF903JA1HM3",
       "scheme_name": "Sundaram Overnight Fund",
-      "nav": 1020.7982,
-      "nav_date": "24-Dec-2026"
+      "nav": 1021.3029,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146955",
@@ -52745,16 +52745,16 @@
       "isin_growth": "INF903JA1GZ7",
       "isin_reinvestment": "-",
       "scheme_name": "Sundaram Overnight Fund",
-      "nav": 1475.2229,
-      "nav_date": "24-Dec-2026"
+      "nav": 1475.9402,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146960",
       "isin_growth": "INF903JA1HA8",
       "isin_reinvestment": "INF903JA1HF7",
       "scheme_name": "Sundaram Overnight Fund",
-      "nav": 1015.2605,
-      "nav_date": "24-Dec-2026"
+      "nav": 1015.7542,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "146954",
@@ -52769,8 +52769,8 @@
       "isin_growth": "INF0R8F01075",
       "isin_reinvestment": "-",
       "scheme_name": "Zerodha CASE Overnight Fund",
-      "nav": 10.9455,
-      "nav_date": "24-Dec-2026"
+      "nav": 10.9508,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "154805",
@@ -62033,32 +62033,32 @@
       "isin_growth": "INF740KA1YE9",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Multi Asset Omni Fund of Funds",
-      "nav": 10.441,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.4167,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154166",
       "isin_growth": "INF740KA1YF6",
       "isin_reinvestment": "INF740KA1YG4",
       "scheme_name": "DSP Multi Asset Omni Fund of Funds",
-      "nav": 10.441,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.4167,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154165",
       "isin_growth": "INF740KA1YB5",
       "isin_reinvestment": "-",
       "scheme_name": "DSP Multi Asset Omni Fund of Funds",
-      "nav": 10.3761,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.3519,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154168",
       "isin_growth": "INF740KA1YC3",
       "isin_reinvestment": "INF740KA1YD1",
       "scheme_name": "DSP Multi Asset Omni Fund of Funds",
-      "nav": 10.3761,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.3519,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153487",
@@ -62097,96 +62097,96 @@
       "isin_growth": "INF754K01NY5",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond ETF FOF - April 2032",
-      "nav": 13.3568,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.3435,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149402",
       "isin_growth": "INF754K01NZ2",
       "isin_reinvestment": "INF754K01OA3",
       "scheme_name": "BHARAT Bond ETF FOF - April 2032",
-      "nav": 12.764,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.7513,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149400",
       "isin_growth": "INF754K01NW9",
       "isin_reinvestment": "INF754K01NX7",
       "scheme_name": "BHARAT Bond ETF FOF - April 2032",
-      "nav": 12.7641,
-      "nav_date": "23-Dec-2026"
+      "nav": 12.7514,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149399",
       "isin_growth": "INF754K01NV1",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond ETF FOF - April 2032",
-      "nav": 13.3568,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.3435,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150989",
       "isin_growth": "INF754K01RC2",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond ETF FOF - April 2033",
-      "nav": 13.0187,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.0427,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150990",
       "isin_growth": "INF754K01RD0",
       "isin_reinvestment": "INF754K01RE8",
       "scheme_name": "BHARAT Bond ETF FOF - April 2033",
-      "nav": 13.0187,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.0427,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150991",
       "isin_growth": "INF754K01QY8",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond ETF FOF - April 2033",
-      "nav": 13.0187,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.0427,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150988",
       "isin_growth": "INF754K01QZ5",
       "isin_reinvestment": "INF754K01RA6",
       "scheme_name": "BHARAT Bond ETF FOF - April 2033",
-      "nav": 13.0186,
-      "nav_date": "23-Dec-2026"
+      "nav": 13.0426,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147857",
       "isin_growth": "INF754K01KY1",
       "isin_reinvestment": "-",
       "scheme_name": "Bharat Bond FOF - April 2030",
-      "nav": 16.0202,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0221,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147855",
       "isin_growth": "INF754K01KZ8",
       "isin_reinvestment": "INF754K01LA9",
       "scheme_name": "Bharat Bond FOF - April 2030",
-      "nav": 16.0202,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0221,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147854",
       "isin_growth": "INF754K01KV7",
       "isin_reinvestment": "-",
       "scheme_name": "Bharat Bond FOF - April 2030",
-      "nav": 16.0202,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0221,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147856",
       "isin_growth": "INF754K01KW5",
       "isin_reinvestment": "INF754K01KX3",
       "scheme_name": "Bharat Bond FOF - April 2030",
-      "nav": 16.0202,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0221,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148449",
@@ -62225,32 +62225,32 @@
       "isin_growth": "INF754K01LP7",
       "isin_reinvestment": "INF754K01LQ5",
       "scheme_name": "BHARAT Bond FOF- April 2031",
-      "nav": 14.2669,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.2389,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148451",
       "isin_growth": "INF754K01LM4",
       "isin_reinvestment": "INF754K01LN2",
       "scheme_name": "BHARAT Bond FOF- April 2031",
-      "nav": 14.2669,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.2388,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148450",
       "isin_growth": "INF754K01LO0",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond FOF- April 2031",
-      "nav": 14.2669,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.2388,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148452",
       "isin_growth": "INF754K01LL6",
       "isin_reinvestment": "-",
       "scheme_name": "BHARAT Bond FOF- April 2031",
-      "nav": 14.2668,
-      "nav_date": "23-Dec-2026"
+      "nav": 14.2388,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150581",
@@ -62305,64 +62305,64 @@
       "isin_growth": "INF754K01VK7",
       "isin_reinvestment": "INF754K01VL5",
       "scheme_name": "Edelweiss Income Plus Arbitrage Omni Fund of Funds",
-      "nav": 10.5678,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.5663,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153712",
       "isin_growth": "INF754K01VF7",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Income Plus Arbitrage Omni Fund of Funds",
-      "nav": 10.7886,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7871,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153715",
       "isin_growth": "INF754K01VG5",
       "isin_reinvestment": "INF754K01VH3",
       "scheme_name": "Edelweiss Income Plus Arbitrage Omni Fund of Funds",
-      "nav": 10.6049,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6035,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153713",
       "isin_growth": "INF754K01VJ9",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Income Plus Arbitrage Omni Fund of Funds",
-      "nav": 10.7513,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.7497,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153776",
       "isin_growth": "INF754K01VN1",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Multi Asset Omni Fund of Fund",
-      "nav": 11.1914,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.1997,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153777",
       "isin_growth": "INF754K01VO9",
       "isin_reinvestment": "INF754K01VP6",
       "scheme_name": "Edelweiss Multi Asset Omni Fund of Fund",
-      "nav": 11.1914,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.1997,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153779",
       "isin_growth": "INF754K01VR2",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Multi Asset Omni Fund of Fund",
-      "nav": 10.9965,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.0043,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153778",
       "isin_growth": "INF754K01VS0",
       "isin_reinvestment": "INF754K01VT8",
       "scheme_name": "Edelweiss Multi Asset Omni Fund of Fund",
-      "nav": 10.9965,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.0043,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154072",
@@ -62609,24 +62609,24 @@
       "isin_growth": "INF109K01X40",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Aggressive Hybrid Active FOF",
-      "nav": 255.101,
-      "nav_date": "23-Dec-2026"
+      "nav": 253.4393,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102135",
       "isin_growth": "INF109K01852",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Aggressive Hybrid Active FOF",
-      "nav": 235.0432,
-      "nav_date": "23-Dec-2026"
+      "nav": 233.5052,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102136",
       "isin_growth": "INF109K01FR2",
       "isin_reinvestment": "INF109K01860",
       "scheme_name": "ICICI Prudential Aggressive Hybrid Active FOF - Dividend Option",
-      "nav": 182.2026,
-      "nav_date": "23-Dec-2026"
+      "nav": 181.0104,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "143904",
@@ -62713,112 +62713,112 @@
       "isin_growth": "INF109K1A468",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Active FOF",
-      "nav": 10.8692,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.783,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154265",
       "isin_growth": "INF109K1A450",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Active FOF",
-      "nav": 10.7849,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6991,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148035",
       "isin_growth": "INF109KC1I49",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Omni FOF",
-      "nav": 34.2115,
-      "nav_date": "23-Dec-2026"
+      "nav": 33.9404,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148036",
       "isin_growth": "INF109KC1I64",
       "isin_reinvestment": "INF109KC1I56",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Omni FOF",
-      "nav": 26.6439,
-      "nav_date": "23-Dec-2026"
+      "nav": 26.4327,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148033",
       "isin_growth": "INF109KC1I15",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Omni FOF",
-      "nav": 32.6014,
-      "nav_date": "23-Dec-2026"
+      "nav": 32.3426,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148034",
       "isin_growth": "INF109KC1I31",
       "isin_reinvestment": "INF109KC1I23",
       "scheme_name": "ICICI Prudential Diversified Equity All Cap Omni FOF",
-      "nav": 25.2065,
-      "nav_date": "23-Dec-2026"
+      "nav": 25.0064,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "120679",
       "isin_growth": "INF109K01X16",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF",
-      "nav": 142.5024,
-      "nav_date": "23-Dec-2026"
+      "nav": 141.7564,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "120680",
       "isin_growth": "INF109K01W90",
       "isin_reinvestment": "INF109K01X08",
       "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF",
-      "nav": 111.7499,
-      "nav_date": "23-Dec-2026"
+      "nav": 111.1649,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102137",
       "isin_growth": "INF109K01837",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF",
-      "nav": 127.1344,
-      "nav_date": "23-Dec-2026"
+      "nav": 126.4657,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "102138",
       "isin_growth": "INF109K01FJ9",
       "isin_reinvestment": "INF109K01845",
       "scheme_name": "ICICI Prudential Dynamic Asset Allocation Active FOF- Dividend",
-      "nav": 97.702,
-      "nav_date": "23-Dec-2026"
+      "nav": 97.188,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147648",
       "isin_growth": "INF109KC1F34",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Global Advantage Fund (FOF)",
-      "nav": 22.2574,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.3207,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147645",
       "isin_growth": "INF109KC1F42",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Global Advantage Fund (FOF)",
-      "nav": 22.2574,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.3206,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147647",
       "isin_growth": "INF109KC1F00",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Global Advantage Fund (FOF)",
-      "nav": 21.1888,
-      "nav_date": "23-Dec-2026"
+      "nav": 21.2486,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "147646",
       "isin_growth": "INF109KC1F18",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Global Advantage Fund (FOF)",
-      "nav": 21.1881,
-      "nav_date": "23-Dec-2026"
+      "nav": 21.2479,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "120685",
@@ -62921,16 +62921,16 @@
       "isin_growth": "INF109K1A559",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Multi-Asset Active FOF",
-      "nav": 9.9715,
-      "nav_date": "23-Dec-2026"
+      "nav": 9.9559,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "154450",
       "isin_growth": "INF109K1A542",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Multi-Asset Active FOF",
-      "nav": 9.9238,
-      "nav_date": "23-Dec-2026"
+      "nav": 9.908,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148822",
@@ -63033,32 +63033,32 @@
       "isin_growth": "INF109KC1Y15",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Passive Multi-Asset Fund of Funds",
-      "nav": 17.0912,
-      "nav_date": "23-Dec-2026"
+      "nav": 17.0839,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149442",
       "isin_growth": "INF109KC1Y23",
       "isin_reinvestment": "INF109KC1Y31",
       "scheme_name": "ICICI Prudential Passive Multi-Asset Fund of Funds",
-      "nav": 17.1023,
-      "nav_date": "23-Dec-2026"
+      "nav": 17.0951,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149439",
       "isin_growth": "INF109KC1X81",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Passive Multi-Asset Fund of Funds",
-      "nav": 16.7341,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.7268,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149440",
       "isin_growth": "INF109KC1X99",
       "isin_reinvestment": "INF109KC1Y07",
       "scheme_name": "ICICI Prudential Passive Multi-Asset Fund of Funds",
-      "nav": 16.7342,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.7269,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149775",
@@ -63529,32 +63529,32 @@
       "isin_growth": "INF082J01093",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Diversified Equity All Cap Active FOF",
-      "nav": 91.014,
-      "nav_date": "23-Dec-2026"
+      "nav": 90.32,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "112038",
       "isin_growth": "INF082J01101",
       "isin_reinvestment": "INF082J01119",
       "scheme_name": "Quantum Diversified Equity All Cap Active FOF",
-      "nav": 89.723,
-      "nav_date": "23-Dec-2026"
+      "nav": 89.039,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "141063",
       "isin_growth": "INF082J01275",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Diversified Equity All Cap Active FOF",
-      "nav": 88.748,
-      "nav_date": "23-Dec-2026"
+      "nav": 88.069,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "141062",
       "isin_growth": "INF082J01283",
       "isin_reinvestment": "INF082J01291",
       "scheme_name": "Quantum Diversified Equity All Cap Active FOF",
-      "nav": 87.461,
-      "nav_date": "23-Dec-2026"
+      "nav": 86.792,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "115132",
@@ -63577,64 +63577,64 @@
       "isin_growth": "INF082J01168",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Multi Asset Active FOF",
-      "nav": 36.8516,
-      "nav_date": "23-Dec-2026"
+      "nav": 36.7634,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "141072",
       "isin_growth": "INF082J01341",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Multi Asset Active FOF",
-      "nav": 35.8215,
-      "nav_date": "23-Dec-2026"
+      "nav": 35.7354,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150390",
       "isin_growth": "INF082J01416",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Nifty 50 ETF FOF",
-      "nav": 15.2133,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.0922,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150389",
       "isin_growth": "INF082J01424",
       "isin_reinvestment": "-",
       "scheme_name": "Quantum Nifty 50 ETF FOF",
-      "nav": 15.1343,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.0137,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153832",
       "isin_growth": "INF200KB1AA9",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Dynamic Asset Allocation Active FoF",
-      "nav": 10.7127,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6733,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153831",
       "isin_growth": "INF200KB1977",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Dynamic Asset Allocation Active FoF",
-      "nav": 10.5708,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.5316,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153834",
       "isin_growth": "INF200KB1985",
       "isin_reinvestment": "INF200KB1993",
       "scheme_name": "SBI Dynamic Asset Allocation Active FoF",
-      "nav": 10.5708,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.5317,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "153833",
       "isin_growth": "INF200KB1AB7",
       "isin_reinvestment": "INF200KB1AC5",
       "scheme_name": "SBI Dynamic Asset Allocation Active FoF",
-      "nav": 10.712,
-      "nav_date": "23-Dec-2026"
+      "nav": 10.6726,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119789",
@@ -64249,32 +64249,32 @@
       "isin_growth": "INF251K01QT5",
       "isin_reinvestment": "-",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.939,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0243,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150287",
       "isin_growth": "INF251K01QU3",
       "isin_reinvestment": "INF251K01QV1",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.939,
-      "nav_date": "23-Dec-2026"
+      "nav": 16.0243,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150286",
       "isin_growth": "INF251K01QR9",
       "isin_reinvestment": "INF251K01QS7",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.0207,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.1007,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150284",
       "isin_growth": "INF251K01QQ1",
       "isin_reinvestment": "-",
       "scheme_name": "Baroda BNP Paribas Aqua Fund of Fund",
-      "nav": 15.0207,
-      "nav_date": "23-Dec-2026"
+      "nav": 15.1007,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119276",
@@ -64649,32 +64649,32 @@
       "isin_growth": "INF109KC1Z55",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",
-      "nav": 29.5162,
-      "nav_date": "23-Dec-2026"
+      "nav": 29.7281,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149458",
       "isin_growth": "INF109KC1Z63",
       "isin_reinvestment": "INF109KC1Z71",
       "scheme_name": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",
-      "nav": 29.5157,
-      "nav_date": "23-Dec-2026"
+      "nav": 29.7276,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149456",
       "isin_growth": "INF109KC1Z22",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",
-      "nav": 28.2141,
-      "nav_date": "23-Dec-2026"
+      "nav": 28.4161,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149457",
       "isin_growth": "INF109KC1Z30",
       "isin_reinvestment": "INF109KC1Z48",
       "scheme_name": "ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",
-      "nav": 28.2091,
-      "nav_date": "23-Dec-2026"
+      "nav": 28.4111,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "133832",
@@ -67257,32 +67257,32 @@
       "isin_growth": "INF754K01LW3",
       "isin_reinvestment": "INF754K01LX1",
       "scheme_name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
-      "nav": 24.4706,
-      "nav_date": "23-Dec-2026"
+      "nav": 24.4359,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148558",
       "isin_growth": "INF754K01LS1",
       "isin_reinvestment": "INF754K01LT9",
       "scheme_name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
-      "nav": 23.5276,
-      "nav_date": "23-Dec-2026"
+      "nav": 23.494,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148555",
       "isin_growth": "INF754K01LV5",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
-      "nav": 27.7433,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.704,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148557",
       "isin_growth": "INF754K01LR3",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",
-      "nav": 26.794,
-      "nav_date": "23-Dec-2026"
+      "nav": 26.7556,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149254",
@@ -68249,32 +68249,32 @@
       "isin_growth": "INF109KC1U50",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential NASDAQ 100 Index Fund",
-      "nav": 22.5444,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.6376,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149221",
       "isin_growth": "INF109KC1U68",
       "isin_reinvestment": "INF109KC1U76",
       "scheme_name": "ICICI Prudential NASDAQ 100 Index Fund",
-      "nav": 22.5422,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.6355,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149218",
       "isin_growth": "INF109KC1U27",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential NASDAQ 100 Index Fund",
-      "nav": 22.0023,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.0931,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "149220",
       "isin_growth": "INF109KC1U35",
       "isin_reinvestment": "INF109KC1U43",
       "scheme_name": "ICICI Prudential NASDAQ 100 Index Fund",
-      "nav": 22.0019,
-      "nav_date": "23-Dec-2026"
+      "nav": 22.0927,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150452",
@@ -73265,8 +73265,8 @@
       "isin_growth": "INF0QA701854",
       "isin_reinvestment": "-",
       "scheme_name": "Bajaj Finserv Nifty 1D Rate Liquid ETF - Growth",
-      "nav": 1114.3086,
-      "nav_date": "24-Dec-2026"
+      "nav": 1114.8368,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "152356",
@@ -73321,8 +73321,8 @@
       "isin_growth": "INF740KA1UM0",
       "isin_reinvestment": "-",
       "scheme_name": "DSP BSE Liquid Rate ETF",
-      "nav": 1161.2772,
-      "nav_date": "24-Dec-2026"
+      "nav": 1161.8201,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "151886",
@@ -73362,7 +73362,7 @@
       "isin_reinvestment": "INF740KA1EU7",
       "scheme_name": "DSP NIFTY 1D Rate Liquid ETF",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149286",
@@ -73537,8 +73537,8 @@
       "isin_growth": "INF754K01VW2",
       "isin_reinvestment": "-",
       "scheme_name": "Edelweiss Nifty 1D Rate Liquid ETF - Growth",
-      "nav": 1063.7264,
-      "nav_date": "24-Dec-2026"
+      "nav": 1064.2248,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153966",
@@ -73617,8 +73617,8 @@
       "isin_growth": "INF179KC1JG3",
       "isin_reinvestment": "-",
       "scheme_name": "HDFC NIFTY 1D Rate Liquid ETF",
-      "nav": 1093.6817,
-      "nav_date": "24-Dec-2026"
+      "nav": 1094.1991,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "135853",
@@ -73753,8 +73753,8 @@
       "isin_growth": "INF109K1A021",
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential BSE Liquid Rate ETF - Growth",
-      "nav": 1095.3764,
-      "nav_date": "24-Dec-2026"
+      "nav": 1095.8963,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "144947",
@@ -73762,7 +73762,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "ICICI Prudential BSE Liquid Rate ETF - IDCW",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "139519",
@@ -74049,8 +74049,8 @@
       "isin_growth": "INF174KA1LV5",
       "isin_reinvestment": "-",
       "scheme_name": "Kotak Nifty 1D Rate Liquid ETF",
-      "nav": 1138.6598,
-      "nav_date": "24-Dec-2026"
+      "nav": 1139.2001,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "153904",
@@ -74498,7 +74498,7 @@
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India ETF Nifty 1D Rate Liquid BeES",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "148800",
@@ -74617,8 +74617,8 @@
       "isin_growth": "INF204KC1FU1",
       "isin_reinvestment": "-",
       "scheme_name": "Nippon India Nifty 1D Rate Liquid ETF- Growth",
-      "nav": 1070.7043,
-      "nav_date": "24-Dec-2026"
+      "nav": 1071.2093,
+      "nav_date": "27-Dec-2026"
     },
     {
       "scheme_code": "149465",
@@ -74697,8 +74697,8 @@
       "isin_growth": "INF200KB1969",
       "isin_reinvestment": "-",
       "scheme_name": "SBI NIFTY 1D Rate Liquid ETF - Growth",
-      "nav": 1071.2226,
-      "nav_date": "24-Dec-2026"
+      "nav": 1071.3881,
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "152168",
@@ -74706,7 +74706,7 @@
       "isin_reinvestment": "INF200KA13Z8",
       "scheme_name": "SBI NIFTY 1D Rate Liquid ETF - IDCW",
       "nav": 1000.0,
-      "nav_date": "24-Dec-2026"
+      "nav_date": "25-Dec-2026"
     },
     {
       "scheme_code": "145648",
@@ -74977,64 +74977,64 @@
       "isin_growth": "INF846K012K9",
       "isin_reinvestment": "-",
       "scheme_name": "Axis NASDAQ 100 US Specific Equity Passive FOF",
-      "nav": 27.2328,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.4684,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150749",
       "isin_growth": "INF846K013K7",
       "isin_reinvestment": "INF846K014K5",
       "scheme_name": "Axis NASDAQ 100 US Specific Equity Passive FOF",
-      "nav": 27.2327,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.4684,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150750",
       "isin_growth": "INF846K015K2",
       "isin_reinvestment": "-",
       "scheme_name": "Axis NASDAQ 100 US Specific Equity Passive FOF",
-      "nav": 26.8166,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.0484,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "150748",
       "isin_growth": "INF846K016K0",
       "isin_reinvestment": "INF846K017K8",
       "scheme_name": "Axis NASDAQ 100 US Specific Equity Passive FOF",
-      "nav": 26.8165,
-      "nav_date": "23-Dec-2026"
+      "nav": 27.0482,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152240",
       "isin_growth": "INF846K017T9",
       "isin_reinvestment": "-",
       "scheme_name": "Axis US Specific Treasury Dynamic Debt Passive FOF",
-      "nav": 11.8221,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.8218,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152241",
       "isin_growth": "INF846K018T7",
       "isin_reinvestment": "INF846K019T5",
       "scheme_name": "Axis US Specific Treasury Dynamic Debt Passive FOF",
-      "nav": 11.8211,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.8209,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152239",
       "isin_growth": "INF846K013T8",
       "isin_reinvestment": "-",
       "scheme_name": "Axis US Specific Treasury Dynamic Debt Passive FOF",
-      "nav": 11.804,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.8038,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "152238",
       "isin_growth": "INF846K014T6",
       "isin_reinvestment": "INF846K016T1",
       "scheme_name": "Axis US Specific Treasury Dynamic Debt Passive FOF",
-      "nav": 11.804,
-      "nav_date": "23-Dec-2026"
+      "nav": 11.8037,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "127073",
@@ -75529,16 +75529,16 @@
       "isin_growth": "INF200KA1R07",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Children's Fund - Investment Plan",
-      "nav": 53.854,
-      "nav_date": "23-Dec-2026"
+      "nav": 53.7444,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "148489",
       "isin_growth": "INF200KA1Q99",
       "isin_reinvestment": "-",
       "scheme_name": "SBI Children's Fund - Investment Plan",
-      "nav": 49.8939,
-      "nav_date": "23-Dec-2026"
+      "nav": 49.7911,
+      "nav_date": "24-Dec-2026"
     },
     {
       "scheme_code": "119719",
