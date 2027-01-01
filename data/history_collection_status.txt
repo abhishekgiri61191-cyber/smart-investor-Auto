@@ -1,5 +1,5 @@
 Success
-Total records: 686302
-From: 2026-10-03
-To: 2026-12-31
-Collected UTC: 2026-12-31T11:32:17.556433+00:00
+Total records: 695066
+From: 2026-10-04
+To: 2027-01-01
+Collected UTC: 2027-01-01T11:47:50.354603+00:00
